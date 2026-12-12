@@ -1,0 +1,552 @@
+{
+  "revision": "d104561ccb4f7e5b",
+  "generatedAt": "2026-12-12T14:07:34.907Z",
+  "files": [
+    {
+      "path": "assets/barriers/weathered-concrete/NOTICE.txt",
+      "bytes": 1402,
+      "sha256": "12c54a5a5d3ce21a6445cfc780ca1ff072b0d57deb29fa9eb7d3f3a011f3648d"
+    },
+    {
+      "path": "assets/barriers/weathered-concrete/yellow-black-game.glb",
+      "bytes": 6149424,
+      "sha256": "1ea35ec55c5f7251b693b17d16168a776d8bc1607bbd4c48b47ac1403b5947c1"
+    },
+    {
+      "path": "assets/cars/processed/terrarush-car.glb",
+      "bytes": 2386684,
+      "sha256": "b3556d814ecdd079ba2068f2efc31b972682f3a60df7e34addcb0518df67916f"
+    },
+    {
+      "path": "assets/environments/kloofendal-partly-cloudy/NOTICE.txt",
+      "bytes": 1260,
+      "sha256": "8e40dac7683e8b3c1aa9c3fe5ba4f27a8672472e7831681e3cd3e73b816d75ac"
+    },
+    {
+      "path": "assets/environments/kloofendal-partly-cloudy/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+      "bytes": 5451493,
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+    },
+    {
+      "path": "assets/fonts/anton/Anton-Regular.ttf",
+      "bytes": 170812,
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+    },
+    {
+      "path": "assets/fonts/anton/NOTICE.txt",
+      "bytes": 241,
+      "sha256": "a057745fe42c01ffff417e4aee693055a2a3d2b6a2497e50a9e5476454a0cd17"
+    },
+    {
+      "path": "assets/fonts/anton/OFL.txt",
+      "bytes": 4484,
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+    },
+    {
+      "path": "assets/materials/bi-stretch/NOTICE.txt",
+      "bytes": 338,
+      "sha256": "434bd4e34e940ec1b1ae1fb3c59bd181155335f4d64539ba1852ab724915f7c9"
+    },
+    {
+      "path": "assets/materials/bi-stretch/bi_stretch_diff_2k.jpg",
+      "bytes": 3249605,
+      "sha256": "67cd1633c6417a39448eb03b76c15b974f728691e95429d86cd493276f20f6b0"
+    },
+    {
+      "path": "assets/materials/bi-stretch/bi_stretch_nor_gl_2k.jpg",
+      "bytes": 3163878,
+      "sha256": "3db5483f9e99481a0724f96d4a10161c6efc3c4129111e4030e1484222fd2545"
+    },
+    {
+      "path": "assets/materials/bi-stretch/bi_stretch_rough_2k.jpg",
+      "bytes": 3516108,
+      "sha256": "bf04b6f037688dd155568b7582df52d7bf1555d1873daf2f0d1b59c3d77ecbec"
+    },
+    {
+      "path": "assets/materials/blue-metal-plate/NOTICE.txt",
+      "bytes": 309,
+      "sha256": "d29173646e8630ebb4c168da67d4b8ee79ff16981928d24af2b5fe0b840a1897"
+    },
+    {
+      "path": "assets/materials/blue-metal-plate/blue_metal_plate_diff_2k.jpg",
+      "bytes": 1518621,
+      "sha256": "82855f6297ad07ea7ea4d1c501e6b56ed4c9c758653ca126bda9fd0ebba63c59"
+    },
+    {
+      "path": "assets/materials/blue-metal-plate/blue_metal_plate_nor_gl_2k.jpg",
+      "bytes": 948237,
+      "sha256": "4cd3069a918cf891295b369b26f47c0a0631c634d0fd1006b6b7412a8f2b3550"
+    },
+    {
+      "path": "assets/materials/blue-metal-plate/blue_metal_plate_rough_2k.jpg",
+      "bytes": 1588770,
+      "sha256": "dd1726d8217fe4f6c3947cb20700d51774a0773e9abaeb4120769c8f6fce1d69"
+    },
+    {
+      "path": "assets/materials/clean-asphalt/NOTICE.txt",
+      "bytes": 835,
+      "sha256": "0e995f0c2cfc3e53d8bd2acdb7d6fb0926b3067ab10fb471814a695f2771d827"
+    },
+    {
+      "path": "assets/materials/clean-asphalt/clean_asphalt_diff_2k.jpg",
+      "bytes": 3314999,
+      "sha256": "9d58f263b695c268e391aa39ea2f6b30ab9f36d279715cc78593a4d43368039c"
+    },
+    {
+      "path": "assets/materials/clean-asphalt/clean_asphalt_nor_gl_2k.jpg",
+      "bytes": 3923727,
+      "sha256": "ee6e217a75851a73ab0ce54501e787b63707e0cf8dfd7293989adf7d3e325162"
+    },
+    {
+      "path": "assets/materials/clean-asphalt/clean_asphalt_rough_2k.jpg",
+      "bytes": 2898463,
+      "sha256": "3b5afbcee7e27fa8908b0e191dd7eda5d4239bbfe68f9ce0b84e4f55f708d2e7"
+    },
+    {
+      "path": "assets/materials/cliff-side/NOTICE.txt",
+      "bytes": 226,
+      "sha256": "02cb75254d3fa985d6a085a9de8488593fdce361e385dde9475be5442afa3d70"
+    },
+    {
+      "path": "assets/materials/cliff-side/cliff_side_diff_2k.webp",
+      "bytes": 979732,
+      "sha256": "c2d66305eccf8798f18fa38ea3bc2a150c321d264fde9b7116be46991dc12261"
+    },
+    {
+      "path": "assets/materials/cliff-side/cliff_side_nor_gl_2k.webp",
+      "bytes": 892496,
+      "sha256": "db5f21c06f34e27b8b9b20d624c8f17c14af34c8ea5a5390e612c943ff2ec294"
+    },
+    {
+      "path": "assets/materials/farm-soil/NOTICE.txt",
+      "bytes": 279,
+      "sha256": "8f755bb2281cbd4f1bfb50a83fb5cd5c13c8fd182953dd088f55c4c024c5dfb5"
+    },
+    {
+      "path": "assets/materials/farm-soil/farm_soil_ao_rough_1k.webp",
+      "bytes": 1132844,
+      "sha256": "aaeba4cbe2519ac0fc9b65d734751be6b84d71ccd74b203232b2116477673a4c"
+    },
+    {
+      "path": "assets/materials/farm-soil/farm_soil_diff_2k.webp",
+      "bytes": 511464,
+      "sha256": "64b19649507c03b5664842b76bea9b48cf4a5e6e358b46f2f561c7754004024f"
+    },
+    {
+      "path": "assets/materials/farm-soil/farm_soil_nor_gl_2k.webp",
+      "bytes": 2450162,
+      "sha256": "f203dca65e26db4feaa30c7bf3abc76b4fdbb53dbe377c04ea0928f93088a4b6"
+    },
+    {
+      "path": "assets/materials/woodland/NOTICE.txt",
+      "bytes": 576,
+      "sha256": "fde719a7a5f7a64c1c28c07ee9f8f92f4befed3ce949c7df362cab7fbae140fd"
+    },
+    {
+      "path": "assets/materials/woodland/color.webp",
+      "bytes": 1466930,
+      "sha256": "be4afbf508fb93223e1c4ce7dde9e21607d8282d0275e2e79d899e99cba3c705"
+    },
+    {
+      "path": "assets/materials/woodland/mask.png",
+      "bytes": 792916,
+      "sha256": "1a66e16c697d1b362fdfc4a580a3c1b5fe3235a517e5c1f12ae0c1d4d62988c8"
+    },
+    {
+      "path": "assets/materials/woodland/normal-rough.webp",
+      "bytes": 4335870,
+      "sha256": "8c003dd0dee061748b815546da7ce05e0d2b8bd80a0a282fe20fdb53cb4a8d92"
+    },
+    {
+      "path": "assets/scenery/CREDITS.md",
+      "bytes": 6398,
+      "sha256": "d5acd2899a69405f9454707f5e2b92529f239ef1cc0b575a5344231adb40afde"
+    },
+    {
+      "path": "assets/scenery/boulder_01-game.glb",
+      "bytes": 279120,
+      "sha256": "734f544e47eaae81a19efb507e9a708de24c6dc255fc26a1ebb1c0f0aa856c8f"
+    },
+    {
+      "path": "assets/scenery/far-atlas.json",
+      "bytes": 326,
+      "sha256": "a4aaf8ca9fed22c1c498d3c3c4e6157c584406bf63fa579f8dbc13c60964cffe"
+    },
+    {
+      "path": "assets/scenery/geology/surface.f32",
+      "bytes": 628804,
+      "sha256": "fdcb4eda619565ab0425c311e775f5ed09ffb35a1c7619f74d1c01a30ef6282f"
+    },
+    {
+      "path": "assets/scenery/mountainside-game.glb",
+      "bytes": 271440,
+      "sha256": "31ffa323cbe0b843c015d4c33d3bf7fb372bf5f43e4fcd86c12150068f8169f7"
+    },
+    {
+      "path": "assets/scenery/pine_tree_01-far-biome.webp",
+      "bytes": 328766,
+      "sha256": "cc22b695d7769b80705e521a499ad58b5ee4623b1088fd325f547f39e42e4473"
+    },
+    {
+      "path": "assets/scenery/pine_tree_01-game.glb",
+      "bytes": 3070580,
+      "sha256": "56035af0b6bfc3c4729fa06b27c7a17f12eafcb3d15034547f56a45c3f73d2d9"
+    },
+    {
+      "path": "assets/scenery/pine_tree_01-mid-game.glb",
+      "bytes": 2422576,
+      "sha256": "e34ac387c1a3c53b213b280da31e7b24075877a2ce0464a4da382be4cc1f2346"
+    },
+    {
+      "path": "assets/scenery/rock_07-game.glb",
+      "bytes": 140648,
+      "sha256": "e0edb1cb15abea5e5a8937041269a49c893f12ab00884161d130b188eb752c03"
+    },
+    {
+      "path": "assets/scenery/rock_face_02-game.glb",
+      "bytes": 243648,
+      "sha256": "bacefd29ed707e322dd7b69418e4ae8d4dcbbb199c78a41150d0b89070b2a576"
+    },
+    {
+      "path": "assets/scenery/tree_small_02-far-biome.webp",
+      "bytes": 325210,
+      "sha256": "f55b24dde538b806183a74945b1b0c59f1b8eaed85a4f819ab290879713f7032"
+    },
+    {
+      "path": "assets/scenery/tree_small_02-game.glb",
+      "bytes": 5336992,
+      "sha256": "1a1de205c0852a261e65b634d6a76c40f17437a55bf49aa8736b2afd82772aed"
+    },
+    {
+      "path": "assets/scenery/tree_small_02-mid-game.glb",
+      "bytes": 2295352,
+      "sha256": "9bf8dba0c44432e998ef494b07591e4ffc6b90560394c9bc1b3dcd49e0cdde9e"
+    },
+    {
+      "path": "assets/scenery/understory-game.glb",
+      "bytes": 1740276,
+      "sha256": "1e083dc2c8832dbbede204bf59dc02f4a8b19987d68e33ebeda03d3503a04bcd"
+    },
+    {
+      "path": "map.html",
+      "bytes": 1666,
+      "sha256": "36779be5be0ddf3609b03b13a901edef54b313897e58ba16a29f1ccae58e77d4"
+    },
+    {
+      "path": "play.html",
+      "bytes": 5015,
+      "sha256": "d6f399bc20e396af7b61643380cd50e2217babef15e348cf8d79485cb983a7a2"
+    },
+    {
+      "path": "src/canyon-geology.js",
+      "bytes": 1945,
+      "sha256": "27c440cb1a9b000931262694dfb8e3effc2275ab62f153eb8fd6f04df4bb6993"
+    },
+    {
+      "path": "src/canyon-layout.js",
+      "bytes": 24937,
+      "sha256": "a1a5da6c9f1a398be64de39d394c316d489a84171a57e0c0e3512d85607878a6"
+    },
+    {
+      "path": "src/car-visual.js",
+      "bytes": 5804,
+      "sha256": "a451597e340a07afbf39f02c4bccc2f517a79f9892b9065af55249502c5848a3"
+    },
+    {
+      "path": "src/drive-audio.js",
+      "bytes": 3773,
+      "sha256": "1b50440302f27086bab500e892dac8bdb421adfa5b0611fcb36673aa66661a74"
+    },
+    {
+      "path": "src/drive-barriers.js",
+      "bytes": 5869,
+      "sha256": "788e5ae89ac68b1da0e8f3d33af80adb4abe5fa1ff20a325e4829a43ce96c677"
+    },
+    {
+      "path": "src/drive-bridge.js",
+      "bytes": 5116,
+      "sha256": "da443a27c13ccb3abafe84d3cc404fdb6e465d7d34cde552c4f0460ee09cfe2b"
+    },
+    {
+      "path": "src/drive-camera.js",
+      "bytes": 4433,
+      "sha256": "6328b19a568002dc51beca524f98895105a3e56c79d6a3b7e1e53e99b97dde6d"
+    },
+    {
+      "path": "src/drive-canyon.js",
+      "bytes": 17520,
+      "sha256": "32166c24f634c338b0b0a07cf08ed9c3cf9d0abfed8780885500b0277b5ec6f4"
+    },
+    {
+      "path": "src/drive-car.js",
+      "bytes": 21838,
+      "sha256": "f2c9a7ea9416585447d0c1fd54d692b20ef2732696c0bc764088d838314e5f48"
+    },
+    {
+      "path": "src/drive-collision-index.js",
+      "bytes": 2188,
+      "sha256": "22c45b57a945b594d29fa87e3343448c31731d88c82f7c94dd5d322bc3ad0bef"
+    },
+    {
+      "path": "src/drive-contact-shadows.js",
+      "bytes": 2088,
+      "sha256": "15e44f2a7c6274a0b5ecdd1245950f71fb34a3fc5c1a0f548f578048182fa87d"
+    },
+    {
+      "path": "src/drive-effects.js",
+      "bytes": 6616,
+      "sha256": "c01cc872ffaaa1dec14805dd0894a72a980cfb391b6785ade6e74e936d4ec63d"
+    },
+    {
+      "path": "src/drive-environment.js",
+      "bytes": 5240,
+      "sha256": "29b7dd9d0e7f86a2f22408e94d50bf222c41638b3618797deed9b47ba40d7a6c"
+    },
+    {
+      "path": "src/drive-finish.js",
+      "bytes": 494,
+      "sha256": "a9ba52badbd8aee4e6f13ff1547efef4c0d145898d74c1bd28163a4c2b436c26"
+    },
+    {
+      "path": "src/drive-ground.js",
+      "bytes": 2575,
+      "sha256": "ec9939c6390048fef537b77dcb123e4e267ecf91ba5bc6f904ea6d33ffac7520"
+    },
+    {
+      "path": "src/drive-markers.js",
+      "bytes": 14066,
+      "sha256": "fc58cde3a5b610dc944127166add91c55fcb9c09a468a2eec12b41415381b81d"
+    },
+    {
+      "path": "src/drive-motion.js",
+      "bytes": 6123,
+      "sha256": "042e04d21a9ce8fb312f1b378a31b69aec0c22cd1c930447dff98def6fc19006"
+    },
+    {
+      "path": "src/drive-presentation.js",
+      "bytes": 2149,
+      "sha256": "ebb7b84116e0b807385278326bc45f48686e49e6d70b0e22fcb1147c84db80e4"
+    },
+    {
+      "path": "src/drive-profiler.js",
+      "bytes": 3816,
+      "sha256": "6a2599a7adc37c1d9b55a8af3157d95d0e42a84d7fa8f26fe10ca1ab89b17ebb"
+    },
+    {
+      "path": "src/drive-race.js",
+      "bytes": 4851,
+      "sha256": "740fe9bb199764ba6bb600a95f7826694cd1722548d2a7d00aaa59c38e5f7c7d"
+    },
+    {
+      "path": "src/drive-rock-detail.js",
+      "bytes": 6220,
+      "sha256": "7f775ba4d8710baaae0c683d37272724b1c8a52bc623a6082d62d3e3d0b777a4"
+    },
+    {
+      "path": "src/drive-scenery-layout.js",
+      "bytes": 665924,
+      "sha256": "8bab338d25901c363f1c6cfb647b358123aea2c11d56c53fa92d0cd426bc6ad6"
+    },
+    {
+      "path": "src/drive-scenery.js",
+      "bytes": 16358,
+      "sha256": "097171675be73d4a775a9ca4fd526c5c33f67dc5c3d8a67e50f78e4d3134232b"
+    },
+    {
+      "path": "src/drive-speed.js",
+      "bytes": 509,
+      "sha256": "0131347934a257ede4b5dd8df4e12ce276ac7addbca0ad881f0554290b8c4318"
+    },
+    {
+      "path": "src/drive-surface.js",
+      "bytes": 7953,
+      "sha256": "f3da0648392109e241b64c0224022b3364e75ff967e37315d1991c3a7035b317"
+    },
+    {
+      "path": "src/drive-terrain.js",
+      "bytes": 20183,
+      "sha256": "2567528fdf9bfc271172ef8a933156464793da8a6d9a04d88b36aaed7958b74b"
+    },
+    {
+      "path": "src/drive-tuning.js",
+      "bytes": 1427,
+      "sha256": "8906d9ea2de4059b3da150bacfc26c7360fd8361c20d89f908625d306ae0e150"
+    },
+    {
+      "path": "src/drive-understory.js",
+      "bytes": 9991,
+      "sha256": "3bcafc75fb5eb4cc970675b3343f3d30507777092288b730f8d640cc0e978344"
+    },
+    {
+      "path": "src/drive-world.js",
+      "bytes": 6748,
+      "sha256": "6014a1f8be653f8b48c982ee6b66d07c7311f573db027297b9d0976dd44fc531"
+    },
+    {
+      "path": "src/hex-track-card.js",
+      "bytes": 3064,
+      "sha256": "4b90b2129b6d4a05034fa56522595d7d161cf360de8f1a4ffa12aeea94490e06"
+    },
+    {
+      "path": "src/layout-format.js",
+      "bytes": 3143,
+      "sha256": "ee62b91dcfd9dbdbb40c84d1ab050390321d0ffb9739d1d69a60b33aef235568"
+    },
+    {
+      "path": "src/layout-models.js",
+      "bytes": 26188,
+      "sha256": "00bf18cf55d1b914f956d7d16b2f562e370aa44f1673cf24ca5c1922d3d57c3c"
+    },
+    {
+      "path": "src/layout-runtime.js",
+      "bytes": 1830,
+      "sha256": "645680310660bbb319707ab86db0d16c20792f1e65f26f78d065f47a8afc2f7d"
+    },
+    {
+      "path": "src/layout-types.json",
+      "bytes": 16804,
+      "sha256": "14a0210b373b260d7fa629b276e2688b84938a1287324338eb52661175eb8c02"
+    },
+    {
+      "path": "src/map-view.js",
+      "bytes": 6607,
+      "sha256": "33421a62cc9da03f3623943cb596f450b2aa256c44bbb7a2e614e81b432b4457"
+    },
+    {
+      "path": "src/play-boot.js",
+      "bytes": 1112,
+      "sha256": "d851cc55dfbf50c0d9b4744fc2393b00e1b80a0a1f296996f75a21793a284c68"
+    },
+    {
+      "path": "src/play.css",
+      "bytes": 10594,
+      "sha256": "ed28302793d1e3424058bb869b6e4bbaf35ca9b8a7a9eff3f278bd848a2ee4c7"
+    },
+    {
+      "path": "src/play.js",
+      "bytes": 25948,
+      "sha256": "76eac17a69e446830660828196ce5a270584dcb1a71e250ff7846e17c4f628b4"
+    },
+    {
+      "path": "src/preview-lighting.js",
+      "bytes": 1525,
+      "sha256": "09e233f4797bab4d32ec094a83ce95206dc3d9c442afc94bd0688b20aed69adb"
+    },
+    {
+      "path": "src/rock-detail-layout.js",
+      "bytes": 1044786,
+      "sha256": "b9f505d2ba3caff5cb08fd8bddccc18e8c64c109be90019b0d4f1d17e6dbacb6"
+    },
+    {
+      "path": "src/scenery-transition.js",
+      "bytes": 1708,
+      "sha256": "d8d5410a0939e78d2d3b35aed02c6c7948c8727f164cea4f130aec576187fbd3"
+    },
+    {
+      "path": "src/start-biome-layout.js",
+      "bytes": 16470,
+      "sha256": "a7de34c9caad151a82651ab82b13f2c07dd084b5c850b1483417ce68134f80c2"
+    },
+    {
+      "path": "src/start-biome-zone.js",
+      "bytes": 757,
+      "sha256": "24f7d34c72f85e429e8e427ce584f29b28e5245917c1617012533eac2fe3db05"
+    },
+    {
+      "path": "src/start-cliff-layout.js",
+      "bytes": 224733,
+      "sha256": "a371bfee3c444051f7581d60e75a02b3d24e4e1d8a684a8f86b234feafc71a9e"
+    },
+    {
+      "path": "src/start-forest-floor.js",
+      "bytes": 5684,
+      "sha256": "5a80c8c6dde7a1ee89c338fb84d9cd9a09cc63ce8974c7e9257e7da01387a224"
+    },
+    {
+      "path": "src/terrain-preview-footprint.js",
+      "bytes": 1728,
+      "sha256": "54f2b3674a06b19fa245051ab86fd4ab2eb8e3a2974612308e401e37e2c1a9d1"
+    },
+    {
+      "path": "src/terrain-surface.js",
+      "bytes": 20746,
+      "sha256": "98674c09baabf905c3297b826fe559bd66ca58bd1d4c78b05944aaac62743f76"
+    },
+    {
+      "path": "src/track-card-input.js",
+      "bytes": 1238,
+      "sha256": "96b58a9782d0d8de58879dc1be51009afeed02bb81a204d9e0a3f8df806c9db4"
+    },
+    {
+      "path": "src/track-preview.js",
+      "bytes": 3576,
+      "sha256": "001832af5d17df23a3bef102ccaa2fb503d614c107dbf43dabccc4c1ed837db3"
+    },
+    {
+      "path": "src/ui-theme.css",
+      "bytes": 632,
+      "sha256": "7d2e4795a36ce8f4816ed141aa9b7cbb280ee9a911e53b77c12786a3b5cbc0c8"
+    },
+    {
+      "path": "src/woodland-layout.js",
+      "bytes": 6737559,
+      "sha256": "51359d95a39046a1809e6b80ae7665f0d867504452542c282612c285f08da20f"
+    },
+    {
+      "path": "src/woodland-region.js",
+      "bytes": 1802,
+      "sha256": "bc5a55e3dbc63375e42b27ff82eba42584f8c7b11763f924654c5690a4a72dc9"
+    },
+    {
+      "path": "src/woodland-surface.js",
+      "bytes": 5919,
+      "sha256": "af7dd284ae3c671098589ec72cb298e189324e1d19835d58c3c777e254a352ef"
+    },
+    {
+      "path": "tracks/jumper-airlines.json",
+      "bytes": 97796,
+      "sha256": "e6fd297b37ec601393472ed3d75f76863ee15ec94aed367185f93a2879587942"
+    },
+    {
+      "path": "tracks/layout-manifest.json",
+      "bytes": 207,
+      "sha256": "9b1753a2b26447eb0134f0db9fbc8a4c7be8f65f1543e91e36476262048250f6"
+    },
+    {
+      "path": "tracks/parts-catalog.json",
+      "bytes": 7900,
+      "sha256": "4490e04d91bb1ca4437de6f1ba1d11d01e74762690f5fdf4b172c03bfcb1f951"
+    },
+    {
+      "path": "vendor/three/BufferGeometryUtils.js",
+      "bytes": 31918,
+      "sha256": "3a6701d824adfe05dc28c09b6c1d64aeab9a183bc3b944d85f15f596e5c6c2b3"
+    },
+    {
+      "path": "vendor/three/GLTFLoader.js",
+      "bytes": 108527,
+      "sha256": "1f9b02acfbf219a6ebb77f09e355500449a3ba9e6a77d87e0de72c0b9315ea4e"
+    },
+    {
+      "path": "vendor/three/OrbitControls.js",
+      "bytes": 29880,
+      "sha256": "6b2f7df940a94e9aefe48466d8722c882e1430072c1dd680e978e0d70527ff00"
+    },
+    {
+      "path": "vendor/three/RGBELoader.js",
+      "bytes": 11389,
+      "sha256": "86f2ee7669e59f307b778515356148358a8898ddbe217b42f5b66979b3a324aa"
+    },
+    {
+      "path": "vendor/three/SOURCE.txt",
+      "bytes": 389,
+      "sha256": "65273446b2a2731d0fd2550b5827f0ab72548cbaf57635175a5c04f17e992c6a"
+    },
+    {
+      "path": "vendor/three/three.module.js",
+      "bytes": 1272972,
+      "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+    }
+  ],
+  "totalBytes": 78551887
+}
