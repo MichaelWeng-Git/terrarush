@@ -1,6 +1,6 @@
 {
-  "revision": "d104561ccb4f7e5b",
-  "generatedAt": "2026-12-12T14:07:34.907Z",
+  "revision": "1b8f3f98c841dac1",
+  "generatedAt": "2026-12-13T08:51:51.540Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -149,8 +149,8 @@
     },
     {
       "path": "assets/materials/woodland/mask.png",
-      "bytes": 792916,
-      "sha256": "1a66e16c697d1b362fdfc4a580a3c1b5fe3235a517e5c1f12ae0c1d4d62988c8"
+      "bytes": 801078,
+      "sha256": "1072617215f1b6bc499bd869f1cd323142e6948b71780d54c9d6774fb1b397ac"
     },
     {
       "path": "assets/materials/woodland/normal-rough.webp",
@@ -234,8 +234,23 @@
     },
     {
       "path": "play.html",
-      "bytes": 5015,
-      "sha256": "d6f399bc20e396af7b61643380cd50e2217babef15e348cf8d79485cb983a7a2"
+      "bytes": 5064,
+      "sha256": "0cdb93dfcbb2ff0fe4e53cbef84e656279ad32a1265443cf4e5e40e91e8daca9"
+    },
+    {
+      "path": "src/account-client.js",
+      "bytes": 10887,
+      "sha256": "123ff28d6e83e289635d7d8bb3368dde50f58551a8bd25b875ad63e2a3b94aa4"
+    },
+    {
+      "path": "src/accounts.css",
+      "bytes": 11279,
+      "sha256": "81736cfa4e94845937e12bb3d529f393d619045a7aea6eba9dd0fb414e3c57ae"
+    },
+    {
+      "path": "src/accounts.js",
+      "bytes": 19418,
+      "sha256": "9de95c59977d93eea8f887de2cd23cf45f524a3c6f0d7362ec5bd3819a8deaf5"
     },
     {
       "path": "src/canyon-geology.js",
@@ -274,8 +289,8 @@
     },
     {
       "path": "src/drive-canyon.js",
-      "bytes": 17520,
-      "sha256": "32166c24f634c338b0b0a07cf08ed9c3cf9d0abfed8780885500b0277b5ec6f4"
+      "bytes": 17541,
+      "sha256": "b756691c43f75b6bdf2bf8ca79ae0ac1b899348f4f0ebb7738064a36a677aa15"
     },
     {
       "path": "src/drive-car.js",
@@ -349,8 +364,8 @@
     },
     {
       "path": "src/drive-scenery.js",
-      "bytes": 16358,
-      "sha256": "097171675be73d4a775a9ca4fd526c5c33f67dc5c3d8a67e50f78e4d3134232b"
+      "bytes": 16402,
+      "sha256": "b4a199c71843fd094ad40b344f301b8f375eff82ff80990aa749c681c4a12287"
     },
     {
       "path": "src/drive-speed.js",
@@ -374,8 +389,8 @@
     },
     {
       "path": "src/drive-understory.js",
-      "bytes": 9991,
-      "sha256": "3bcafc75fb5eb4cc970675b3343f3d30507777092288b730f8d640cc0e978344"
+      "bytes": 10076,
+      "sha256": "09ed61e283d545c91bb479b80fb68633e3eefa8111787358ac96dbef9ae14c22"
     },
     {
       "path": "src/drive-world.js",
@@ -424,8 +439,8 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 25948,
-      "sha256": "76eac17a69e446830660828196ce5a270584dcb1a71e250ff7846e17c4f628b4"
+      "bytes": 26319,
+      "sha256": "2186ad9f32371960f84b9b2b458ade1c9a76bae312c147f5f0bb078d918fa4ec"
     },
     {
       "path": "src/preview-lighting.js",
@@ -488,9 +503,14 @@
       "sha256": "7d2e4795a36ce8f4816ed141aa9b7cbb280ee9a911e53b77c12786a3b5cbc0c8"
     },
     {
+      "path": "src/woodland-habitat.js",
+      "bytes": 1274,
+      "sha256": "d0476beda674837be1b9182d9bd69a530d8dfeade3821161531c076f5c67a952"
+    },
+    {
       "path": "src/woodland-layout.js",
-      "bytes": 6737559,
-      "sha256": "51359d95a39046a1809e6b80ae7665f0d867504452542c282612c285f08da20f"
+      "bytes": 7144065,
+      "sha256": "7c1acd005bfad1ad4d5a7ebcc6ec4e2d274a78530048b813504eea8b3909b5a3"
     },
     {
       "path": "src/woodland-region.js",
@@ -499,8 +519,8 @@
     },
     {
       "path": "src/woodland-surface.js",
-      "bytes": 5919,
-      "sha256": "af7dd284ae3c671098589ec72cb298e189324e1d19835d58c3c777e254a352ef"
+      "bytes": 5987,
+      "sha256": "419e442c077915cb57d12948cf1f599d428302388b0be8c14fe3d6b68d35eaee"
     },
     {
       "path": "tracks/jumper-airlines.json",
@@ -548,5 +568,17 @@
       "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
     }
   ],
-  "totalBytes": 78551887
+  "deploymentFiles": [
+    {
+      "path": "account-config.json",
+      "bytes": 188,
+      "sha256": "59d892dd88634a98b0b06fe547a28d1adf5db059e0270dfee954df3c3c1a496d"
+    },
+    {
+      "path": "privacy.html",
+      "bytes": 3608,
+      "sha256": "bbeddb65b4b285827acd09a4fa169e04eae0de19a8e9bd208f5d26e131ce121b"
+    }
+  ],
+  "totalBytes": 79010051
 }

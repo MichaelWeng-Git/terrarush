@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "supabaseUrl": "https://zmstqvjuinidxdaevjrb.supabase.co",
+  "publishableKey": "sb_publishable_gXbyH6RzK0GIN2axkDzyAw_houvHSMo",
+  "providers": [
+    "google"
+  ]
+}
