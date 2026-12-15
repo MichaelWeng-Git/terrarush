@@ -1,0 +1,4 @@
+Farm Soil by Amal Kumar / Poly Haven
+https://polyhaven.com/a/farm_soil
+CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Original 2K JPEG maps converted to WebP. AO and roughness downsampled to 1K and packed into R/G channels. No recolouring. Original scan scale: 2 m.
