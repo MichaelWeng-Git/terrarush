@@ -1,6 +1,6 @@
 {
-  "revision": "1b8f3f98c841dac1",
-  "generatedAt": "2026-12-13T08:51:51.540Z",
+  "revision": "c5780e2f8e1c3cf2",
+  "generatedAt": "2026-12-15T07:51:51.017Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -158,6 +158,36 @@
       "sha256": "8c003dd0dee061748b815546da7ce05e0d2b8bd80a0a282fe20fdb53cb4a8d92"
     },
     {
+      "path": "assets/menu-films/bridge-flight.jpg",
+      "bytes": 207092,
+      "sha256": "668f663b3e99fcf1b81cdd7b64272747103d686a3471bc630553c4f9b3a39ed8"
+    },
+    {
+      "path": "assets/menu-films/bridge-flight.mp4",
+      "bytes": 3443175,
+      "sha256": "eedf01629836c000e0be6475ae10c5154b117d734ffbdfdf1818be44b656a038"
+    },
+    {
+      "path": "assets/menu-films/ridge-drift.jpg",
+      "bytes": 135731,
+      "sha256": "0b0b5b1280d1781885ac119bbbcd29534c447e9dce214b9792a2a5395c2b7fb7"
+    },
+    {
+      "path": "assets/menu-films/ridge-drift.mp4",
+      "bytes": 2060199,
+      "sha256": "cc7659990d32a918f43d6c814c206ec8581d9c61a1f822414639654664bc7330"
+    },
+    {
+      "path": "assets/menu-films/valley-flight.jpg",
+      "bytes": 92366,
+      "sha256": "87af2bab32a8731cb8ad8429c7662823c1d0e398c3079b126b2a6d11dd5108df"
+    },
+    {
+      "path": "assets/menu-films/valley-flight.mp4",
+      "bytes": 1339263,
+      "sha256": "05487397cc8321f6002c8e91098ca6d4d837fc30cb1b2e535235f4603c0c7e2c"
+    },
+    {
       "path": "assets/scenery/CREDITS.md",
       "bytes": 6398,
       "sha256": "d5acd2899a69405f9454707f5e2b92529f239ef1cc0b575a5344231adb40afde"
@@ -228,29 +258,39 @@
       "sha256": "1e083dc2c8832dbbede204bf59dc02f4a8b19987d68e33ebeda03d3503a04bcd"
     },
     {
+      "path": "index.html",
+      "bytes": 3211,
+      "sha256": "9faf00a27abeb8d8143f9d6cab5d72d565d703fce31193cbdd8e3148a35984aa"
+    },
+    {
       "path": "map.html",
-      "bytes": 1666,
-      "sha256": "36779be5be0ddf3609b03b13a901edef54b313897e58ba16a29f1ccae58e77d4"
+      "bytes": 1732,
+      "sha256": "a8982cff4bddcb6e99ea4488fdf2833578b73a204e21411eaef3fc1241b0d129"
     },
     {
       "path": "play.html",
-      "bytes": 5064,
-      "sha256": "0cdb93dfcbb2ff0fe4e53cbef84e656279ad32a1265443cf4e5e40e91e8daca9"
+      "bytes": 4711,
+      "sha256": "042b07d1ebc08ebacdf7b780d013e1b4c9bf7685f961c65aae387e5c63d7b5de"
+    },
+    {
+      "path": "src/account-avatar.js",
+      "bytes": 1507,
+      "sha256": "987ec7b5d43e706946ddae59b746f48b79dc784e2077fca36b3ea1dcb3fd273f"
     },
     {
       "path": "src/account-client.js",
-      "bytes": 10887,
-      "sha256": "123ff28d6e83e289635d7d8bb3368dde50f58551a8bd25b875ad63e2a3b94aa4"
+      "bytes": 13835,
+      "sha256": "fd9b42d4444219ccaa5bfe13279f25213bb81a1a2c5370f03f41d70d7def08b7"
     },
     {
       "path": "src/accounts.css",
-      "bytes": 11279,
-      "sha256": "81736cfa4e94845937e12bb3d529f393d619045a7aea6eba9dd0fb414e3c57ae"
+      "bytes": 7022,
+      "sha256": "b21fabccacfe32e99ce992df32a1e3a1b669b97cd121e691db84b7142131e277"
     },
     {
       "path": "src/accounts.js",
-      "bytes": 19418,
-      "sha256": "9de95c59977d93eea8f887de2cd23cf45f524a3c6f0d7362ec5bd3819a8deaf5"
+      "bytes": 11608,
+      "sha256": "e56125e1b2230a1cfe7273a349c6194c7f9611f533d11d75e85ec8eb9aa3be83"
     },
     {
       "path": "src/canyon-geology.js",
@@ -398,6 +438,46 @@
       "sha256": "6014a1f8be653f8b48c982ee6b66d07c7311f573db027297b9d0976dd44fc531"
     },
     {
+      "path": "src/driver-records.js",
+      "bytes": 2891,
+      "sha256": "68a86da371b02db04fa03b8d5e46230286c03ef1386d4e74046ecdd671280087"
+    },
+    {
+      "path": "src/entry-clips.js",
+      "bytes": 832,
+      "sha256": "ca825c0a14c10e0413321b41d871ebb8bff14270c5ec1002e2bf7a57d3c4a6c0"
+    },
+    {
+      "path": "src/entry-flow.js",
+      "bytes": 652,
+      "sha256": "bda502a8a4cb7f3c6e58a575541c239b02c7d89c60e308d28457eafa3a3dbd97"
+    },
+    {
+      "path": "src/entry-game.js",
+      "bytes": 1519,
+      "sha256": "e39b721a9ba3eaa49d81a7c277703012e105da9610a76a7eb1c14e47ab49e1cd"
+    },
+    {
+      "path": "src/entry-success.js",
+      "bytes": 1060,
+      "sha256": "27c6b77bc8339edc21261a437aa7e126321d693786235230621d8128c54820cb"
+    },
+    {
+      "path": "src/entry.css",
+      "bytes": 7091,
+      "sha256": "280c516d921c7782e9bf306212f64a972fd3607143c34091a2837cde154e054d"
+    },
+    {
+      "path": "src/entry.js",
+      "bytes": 7796,
+      "sha256": "0173dfd6d6ea8085a717e1abf1635c4e074b6920e9f9bfb96c3b0d934b8edb32"
+    },
+    {
+      "path": "src/game-access.js",
+      "bytes": 2110,
+      "sha256": "1ed7d8f17553eee18500a15ecd6ed26439b0ce2d65e50ac6bdeb9e8276537f64"
+    },
+    {
       "path": "src/hex-track-card.js",
       "bytes": 3064,
       "sha256": "4b90b2129b6d4a05034fa56522595d7d161cf360de8f1a4ffa12aeea94490e06"
@@ -423,14 +503,19 @@
       "sha256": "14a0210b373b260d7fa629b276e2688b84938a1287324338eb52661175eb8c02"
     },
     {
+      "path": "src/map-boot.js",
+      "bytes": 104,
+      "sha256": "ad4f8b03c51c7e5109ec5a6c8579682eb64700b0237af943b3fc646755458894"
+    },
+    {
       "path": "src/map-view.js",
       "bytes": 6607,
       "sha256": "33421a62cc9da03f3623943cb596f450b2aa256c44bbb7a2e614e81b432b4457"
     },
     {
       "path": "src/play-boot.js",
-      "bytes": 1112,
-      "sha256": "d851cc55dfbf50c0d9b4744fc2393b00e1b80a0a1f296996f75a21793a284c68"
+      "bytes": 1212,
+      "sha256": "3a06ae2d9511441ce611092d2d446e23eba97dcd603bb0799e3dee8f41f38b19"
     },
     {
       "path": "src/play.css",
@@ -439,8 +524,8 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 26319,
-      "sha256": "2186ad9f32371960f84b9b2b458ade1c9a76bae312c147f5f0bb078d918fa4ec"
+      "bytes": 26309,
+      "sha256": "d372bf3b667e6388638400a23ef0e05d57de0c24548d61c4833f478f8dcf69f8"
     },
     {
       "path": "src/preview-lighting.js",
@@ -576,9 +661,9 @@
     },
     {
       "path": "privacy.html",
-      "bytes": 3608,
-      "sha256": "bbeddb65b4b285827acd09a4fa169e04eae0de19a8e9bd208f5d26e131ce121b"
+      "bytes": 3972,
+      "sha256": "66f573f6bdfbf88cc28fe1a52cbe47e44f119032f8f47400705db709753c17e7"
     }
   ],
-  "totalBytes": 79010051
+  "totalBytes": 86307334
 }
