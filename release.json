@@ -1,6 +1,6 @@
 {
-  "revision": "c5780e2f8e1c3cf2",
-  "generatedAt": "2026-12-15T07:51:51.017Z",
+  "revision": "eb268f19dcc3bc2c",
+  "generatedAt": "2026-12-15T13:16:41.556Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -159,18 +159,18 @@
     },
     {
       "path": "assets/menu-films/bridge-flight.jpg",
-      "bytes": 207092,
-      "sha256": "668f663b3e99fcf1b81cdd7b64272747103d686a3471bc630553c4f9b3a39ed8"
+      "bytes": 210810,
+      "sha256": "ca9fda916769d08c880e8400b6141a87f144da9dcc0fe6210a2e46e7946c54c9"
     },
     {
       "path": "assets/menu-films/bridge-flight.mp4",
-      "bytes": 3443175,
-      "sha256": "eedf01629836c000e0be6475ae10c5154b117d734ffbdfdf1818be44b656a038"
+      "bytes": 3444462,
+      "sha256": "7c2b265dc988fdf7365059d63546ded9db9779b6bfd87e59f7247e70912339cc"
     },
     {
       "path": "assets/menu-films/ridge-drift.jpg",
-      "bytes": 135731,
-      "sha256": "0b0b5b1280d1781885ac119bbbcd29534c447e9dce214b9792a2a5395c2b7fb7"
+      "bytes": 90925,
+      "sha256": "f3be0c2ab98e0fad9578e2957ee0d5062dec0f56b7082a83e0271a400f938f81"
     },
     {
       "path": "assets/menu-films/ridge-drift.mp4",
@@ -179,13 +179,13 @@
     },
     {
       "path": "assets/menu-films/valley-flight.jpg",
-      "bytes": 92366,
-      "sha256": "87af2bab32a8731cb8ad8429c7662823c1d0e398c3079b126b2a6d11dd5108df"
+      "bytes": 101233,
+      "sha256": "7990552c2571853f28bc4f75eef9f39b1e4d24ed64dc4b44238ae6bf18c41280"
     },
     {
       "path": "assets/menu-films/valley-flight.mp4",
-      "bytes": 1339263,
-      "sha256": "05487397cc8321f6002c8e91098ca6d4d837fc30cb1b2e535235f4603c0c7e2c"
+      "bytes": 1336616,
+      "sha256": "366e85240354b98a008a3741e437a95b2a4b48c2b133130cdcce41603662e074"
     },
     {
       "path": "assets/scenery/CREDITS.md",
@@ -259,13 +259,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 3211,
-      "sha256": "9faf00a27abeb8d8143f9d6cab5d72d565d703fce31193cbdd8e3148a35984aa"
+      "bytes": 3209,
+      "sha256": "793fdf56948de37f8738f3d61cc3eb4be7c1a8f9544beda7e19647440c40bf3d"
     },
     {
       "path": "map.html",
-      "bytes": 1732,
-      "sha256": "a8982cff4bddcb6e99ea4488fdf2833578b73a204e21411eaef3fc1241b0d129"
+      "bytes": 1852,
+      "sha256": "6b4eb5b9d983aec717044aa718a66f188d94d3ee19527708e585d8de4b913930"
     },
     {
       "path": "play.html",
@@ -279,18 +279,18 @@
     },
     {
       "path": "src/account-client.js",
-      "bytes": 13835,
-      "sha256": "fd9b42d4444219ccaa5bfe13279f25213bb81a1a2c5370f03f41d70d7def08b7"
+      "bytes": 14797,
+      "sha256": "aeba3d55c2c9ff81e47c8c64ec876983713a4e584a0301a63211eb0ad7164fb7"
     },
     {
       "path": "src/accounts.css",
-      "bytes": 7022,
-      "sha256": "b21fabccacfe32e99ce992df32a1e3a1b669b97cd121e691db84b7142131e277"
+      "bytes": 4588,
+      "sha256": "b208f9861fdaa16a372afeafca5a67063a598b80007573f03a5b7068d9fe4fe7"
     },
     {
       "path": "src/accounts.js",
-      "bytes": 11608,
-      "sha256": "e56125e1b2230a1cfe7273a349c6194c7f9611f533d11d75e85ec8eb9aa3be83"
+      "bytes": 9871,
+      "sha256": "268e242bd81cb8c5a8ef22964b11affa14575b35439eb0d98fed16ff2dfc06ac"
     },
     {
       "path": "src/canyon-geology.js",
@@ -306,6 +306,11 @@
       "path": "src/car-visual.js",
       "bytes": 5804,
       "sha256": "a451597e340a07afbf39f02c4bccc2f517a79f9892b9065af55249502c5848a3"
+    },
+    {
+      "path": "src/corners.css",
+      "bytes": 1867,
+      "sha256": "8d99739c0371cd48e4726357b4d643f5b5b85e5751ee40898a00ea1617185572"
     },
     {
       "path": "src/drive-audio.js",
@@ -439,8 +444,8 @@
     },
     {
       "path": "src/driver-records.js",
-      "bytes": 2891,
-      "sha256": "68a86da371b02db04fa03b8d5e46230286c03ef1386d4e74046ecdd671280087"
+      "bytes": 9494,
+      "sha256": "151cd2c728e26c65deef24169dc3c043a78e3a95c617070edfe932cfd845793a"
     },
     {
       "path": "src/entry-clips.js",
@@ -464,18 +469,18 @@
     },
     {
       "path": "src/entry.css",
-      "bytes": 7091,
-      "sha256": "280c516d921c7782e9bf306212f64a972fd3607143c34091a2837cde154e054d"
+      "bytes": 6729,
+      "sha256": "7c691a617927d73bf9716094e9e7e35efd18e156ef4e2768bcd264bc6265d87a"
     },
     {
       "path": "src/entry.js",
-      "bytes": 7796,
-      "sha256": "0173dfd6d6ea8085a717e1abf1635c4e074b6920e9f9bfb96c3b0d934b8edb32"
+      "bytes": 9428,
+      "sha256": "7462d269a82c606e4b954fe28fa39768067f6fe8ec3141856c92b8a355e8bf1f"
     },
     {
       "path": "src/game-access.js",
-      "bytes": 2110,
-      "sha256": "1ed7d8f17553eee18500a15ecd6ed26439b0ce2d65e50ac6bdeb9e8276537f64"
+      "bytes": 2844,
+      "sha256": "ec335e3a51f849e89c100097ee0b1577047300cfd93a905d4fa62eb7d73924be"
     },
     {
       "path": "src/hex-track-card.js",
@@ -503,6 +508,16 @@
       "sha256": "14a0210b373b260d7fa629b276e2688b84938a1287324338eb52661175eb8c02"
     },
     {
+      "path": "src/leaderboard.css",
+      "bytes": 5065,
+      "sha256": "56be3d750c011ff7b34418f7e61eb1e68981965275e0f80838697931e78478ca"
+    },
+    {
+      "path": "src/leaderboard.js",
+      "bytes": 6933,
+      "sha256": "eefdd93cb27f72fc2e70de0c52f176322b084ef633afc421bc213106d50d41df"
+    },
+    {
       "path": "src/map-boot.js",
       "bytes": 104,
       "sha256": "ad4f8b03c51c7e5109ec5a6c8579682eb64700b0237af943b3fc646755458894"
@@ -524,13 +539,18 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 26309,
-      "sha256": "d372bf3b667e6388638400a23ef0e05d57de0c24548d61c4833f478f8dcf69f8"
+      "bytes": 26392,
+      "sha256": "d30c9c659feaf3dee3512e798d9d184f4ba61376be1c44658de68b8fdc8f9cb7"
     },
     {
       "path": "src/preview-lighting.js",
       "bytes": 1525,
       "sha256": "09e233f4797bab4d32ec094a83ce95206dc3d9c442afc94bd0688b20aed69adb"
+    },
+    {
+      "path": "src/ranked-tracks.js",
+      "bytes": 699,
+      "sha256": "f5abe609290e5094a7d4a7333691cd82d050a5e698ff8346d46d82c21de62c68"
     },
     {
       "path": "src/rock-detail-layout.js",
@@ -608,14 +628,29 @@
       "sha256": "419e442c077915cb57d12948cf1f599d428302388b0be8c14fe3d6b68d35eaee"
     },
     {
+      "path": "tracks/bioums-ii.json",
+      "bytes": 71606,
+      "sha256": "7166d15bab4502edc34b977888bee2c7e79ec776d548e79079120093c5c8a311"
+    },
+    {
+      "path": "tracks/community-track-244.json",
+      "bytes": 265507,
+      "sha256": "55da03dd7f2daba7d8198339cdf2396f1d043efe8cfa2970799fe965bfc55de6"
+    },
+    {
       "path": "tracks/jumper-airlines.json",
       "bytes": 97796,
       "sha256": "e6fd297b37ec601393472ed3d75f76863ee15ec94aed367185f93a2879587942"
     },
     {
+      "path": "tracks/kackifyed-winter-5.json",
+      "bytes": 403928,
+      "sha256": "5ff4e5a459d24917a40ebe9533f9b5a615a5fbb2322217942d2a2749c42ae308"
+    },
+    {
       "path": "tracks/layout-manifest.json",
-      "bytes": 207,
-      "sha256": "9b1753a2b26447eb0134f0db9fbc8a4c7be8f65f1543e91e36476262048250f6"
+      "bytes": 475,
+      "sha256": "ea37a9b8ef5a00cf57f13bc9579cb177eee9293365ab8ad57eb4386eba6fae14"
     },
     {
       "path": "tracks/parts-catalog.json",
@@ -663,7 +698,17 @@
       "path": "privacy.html",
       "bytes": 3972,
       "sha256": "66f573f6bdfbf88cc28fe1a52cbe47e44f119032f8f47400705db709753c17e7"
+    },
+    {
+      "path": "about.html",
+      "bytes": 3228,
+      "sha256": "c5a506f72fb8d1e9e70cf50c4e27f5115c09c7e0961557527e652b48b0d05213"
+    },
+    {
+      "path": "assets/menu-films/jumper-airlines.jpg",
+      "bytes": 209633,
+      "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 86307334
+  "totalBytes": 87035225
 }

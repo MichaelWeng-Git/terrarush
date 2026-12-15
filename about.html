@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="color-scheme" content="dark">
+ <meta name="description" content="TerraRush is a 3D time trial racing game for the browser. Race Jumper Airlines, save personal bests and compare times on the leaderboard.">
+ <title>TerraRush — Time trial racing</title>
+ <link rel="stylesheet" href="./releases/eb268f19dcc3bc2c/src/ui-theme.css">
+ <link rel="stylesheet" href="./releases/eb268f19dcc3bc2c/src/corners.css">
+ <style>
+  *{box-sizing:border-box}
+  body{margin:0;color:#fff;background:#090909;font:16px/1.55 var(--font-ui,Arial,sans-serif)}
+  main{width:min(1120px,89%);margin:auto;padding:clamp(24px,5vh,65px) 0}
+  header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  h1,h2,.play,figcaption{font:400 1em/1.1 var(--font-display,Impact,sans-serif);margin:0;text-transform:uppercase}
+  h1{font-size:clamp(42px,9vw,110px)}
+  h2{font-size:clamp(26px,3.5vw,38px)}
+  a{color:inherit;text-underline-offset:4px}
+  a:focus-visible{outline:2px solid #fff;outline-offset:6px}
+  .play{display:flex;align-items:center;gap:.6em;padding:.65em 1.1em;font-size:clamp(17px,2.3vw,25px);text-decoration:none}
+  .play:before{content:"";border-left:.7em solid;border-block:.42em solid transparent}
+  figure{border-radius:var(--radius-box);overflow:hidden;margin:clamp(20px,3vw,36px) 0;position:relative}
+  img{display:block;width:100%;aspect-ratio:3.4;object-fit:cover;object-position:22% 62%}
+  figcaption{position:absolute;bottom:0;right:0;background:#090909;padding:10px 0 0 18px;font-size:16px;letter-spacing:.04em}
+  article{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+  p{color:#d1d1d1;margin:.8em 0 0}
+  footer{border-top:1px solid #383838;margin-top:32px;padding-top:19px;font-size:14px}
+  @media(max-width:680px){
+   article{grid-template-columns:1fr;gap:26px}
+   img{aspect-ratio:1.55;object-position:5% 55%}
+   figcaption{font-size:13px;padding:8px 0 0 12px}
+  }
+ </style>
+</head>
+<body>
+ <main>
+  <header><h1>TerraRush</h1><a class="play" href="./">Play</a></header>
+  <figure>
+   <img src="./assets/menu-films/jumper-airlines.jpg" alt="A TerraRush car clearing the gap between two elevated roads">
+   <figcaption>Jumper Airlines</figcaption>
+  </figure>
+  <article>
+   <section>
+    <h2>Race the clock</h2>
+    <p>TerraRush is a 3D racing game you play in your browser. Take on the jumps and banked turns of Jumper Airlines. Pass the three checkpoints in order and cross the finish line as fast as you can.</p>
+    <p>Compare your splits with your best run, then check the leaderboard to see where you rank.</p>
+   </section>
+   <section>
+    <h2>Your driver profile</h2>
+    <p>Sign in with Google to race. TerraRush uses your Google account ID and email to recognize you and save your best times. Your Google profile photo appears in your account menu.</p>
+    <p>Choose a driver name on your first visit. Other racers see that name and your best time on the leaderboard. Your email stays private.</p>
+   </section>
+  </article>
+  <footer><a href="./privacy.html">Privacy Policy</a><a href="./">Open TerraRush →</a></footer>
+ </main>
+</body>
+</html>
