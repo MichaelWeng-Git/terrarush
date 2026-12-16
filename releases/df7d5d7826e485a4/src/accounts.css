@@ -1,0 +1,71 @@
+@import './corners.css';
+@import './leaderboard.css';
+
+/* The HUD and pause menu share the leaderboard's panel and control styles. */
+kbd,.checkpoint-badge,.speed,.hint-panel,.toast,.error{border-radius:var(--radius-box)}
+.dialog section,.account-menu,#logout-confirmation{
+ background:var(--panel);color:var(--ink);border:1px solid var(--rim);
+ border-radius:var(--radius-box);box-shadow:var(--panel-shadow)
+}
+.dialog button{
+ font:900 clamp(20px,1.8vw,24px)/1.1 var(--font-ui);letter-spacing:-.025em;
+ -webkit-text-stroke:.032em currentColor;min-height:54px;padding:.55em 1em
+}
+.dialog h2{margin-bottom:22px}
+.finish-actions button,.reset-hint button{font-weight:700}
+.checkpoint-badge,.speed,.hint-panel,.toast{border:1px solid var(--rim);box-shadow:var(--panel-shadow)}
+.track-card-shape{filter:drop-shadow(var(--button-depth) var(--button-depth) 0 #000)}
+.track-card:has(.track-card-record:enabled:active) .track-card-shape{filter:drop-shadow(1px 1px 0 #000)}
+.track-card:has(.track-card-record:enabled:active){translate:4px 4px}
+
+/* Account surfaces stay outside the driving HUD. Artwork is static SVG/CSS. */
+.top-actions{display:flex;align-items:center;gap:12px;min-height:42px}
+.top-actions .account-nav-button{display:inline-flex;gap:9px;width:auto;height:42px;padding:8px 16px;font-size:14px;font-weight:700;max-width:210px}
+.top-actions .account-nav-button svg{width:19px;height:19px}
+.account-menu,.top-actions{--button-depth:3px}
+.account-nav-button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* The account menu belongs to the topbar, with no overlay over the track. */
+.top-actions .account-avatar{
+ position:relative;display:grid;place-items:center;flex:none;width:40px;height:40px;
+ padding:0;font:400 20px/1 var(--font-display);overflow:hidden
+}
+.account-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#27272b}
+.account-menu{position:absolute;right:0;top:calc(100% - 11px);width:min(254px,100%);max-height:calc(100dvh - 110px);overflow:auto;padding:12px 14px}
+#account-details,.account-menu footer{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#account-name{font:600 16px/1.3 var(--font-ui);overflow-wrap:anywhere}
+.account-menu button{display:grid;place-items:center;font-size:13px;font-weight:700;min-height:36px;padding:8px 12px}
+.account-menu button:disabled{opacity:.6}
+.account-menu svg{width:18px;height:18px}
+.account-menu footer{margin-top:7px;border-top:1px solid #ffffff26;padding-top:6px}
+.account-menu footer a{font-size:12px;color:#bbb;padding:10px 0}
+.account-menu footer a:hover{text-decoration:underline;text-underline-offset:3px;color:white}
+.account-menu form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px;align-items:center;padding:6px 0}
+.account-menu label{grid-column:1/-1;font-size:12px;font-weight:600}
+.account-menu input{width:100%;height:36px;padding:0 8px;border-radius:var(--radius-box);font:16px var(--font-ui);background:#212124;color:white;border:1px solid #ffffff60}
+.account-menu .account-message{color:#f6bca0;margin:4px 0}
+.finish-save-status{grid-column:1/-1;text-align:center;font-size:14px;color:#eee;text-shadow:0 1px 5px #000}
+.menu-save-status{font-size:13px;color:#ccc}
+.finish-save-status:empty,.menu-save-status:empty{display:none}
+.checking-best [data-hex-label="record"]{visibility:hidden}
+#logout-confirmation{
+ position:fixed;inset:0;margin:auto;width:min(450px,calc(100vw - 36px));
+ padding:32px 26px 26px;text-align:center
+}
+#logout-confirmation::backdrop{background:#000b;backdrop-filter:blur(5px)}
+.signing-out #logout-confirmation{opacity:0;transition:opacity .13s ease-out}
+.signing-out #logout-confirmation::backdrop{background:#080808;transition:background-color .13s ease-out}
+#logout-question{font:400 clamp(22px,5.5vw,28px)/1.3 var(--font-display);letter-spacing:.01em;margin:0 0 26px;text-wrap:balance}
+#logout-confirmation div{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#logout-confirmation button{
+ font:700 17px var(--font-ui);min-height:48px;padding:10px
+}
+#logout-yes{--button-ink:#ff646b}
+.account-message{font-size:13px;line-height:1.5;color:#ddd;margin:12px 0 0;overflow-wrap:anywhere}
+.account-message:empty{display:none}
+
+@media(max-width:650px){
+ .topbar{gap:12px}.top-actions{gap:8px}.top-actions .account-nav-button{padding:8px}.account-nav-button span{display:none}
+ .top-actions .account-avatar{width:36px;height:36px;font-size:18px}
+}
+/* The map menu and all race controls start inert, even on a cold deep link. */
+body:not([data-authorized]) > :not(#launch-help){display:none!important}
