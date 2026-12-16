@@ -1,0 +1,74 @@
+/* The title sits above the framed results. Each choice owns half the available width. */
+.leaderboard-dialog{
+ /* The 1280 × 720 preview is the maximum scale, even on wide displays. */
+ --unit:min(1vw,1.778dvh,12.8px);
+ --pad:max(16px,calc(1.85 * var(--unit)));
+ position:fixed;inset:0;margin:auto;width:clamp(560px,66.66667vw,853.33px);max-width:calc(100vw - 32px);
+ max-height:calc(100dvh - 48px);border:0;padding:0;background:transparent;color:#fff;
+ overflow:visible;overscroll-behavior:contain;scrollbar-width:none
+}
+.leaderboard-dialog[open],.leaderboard-panel{display:flex;flex-direction:column}
+.leaderboard-dialog::backdrop{background:rgba(0,0,0,.68);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#leaderboard-title{
+ outline:0;margin:0 0 max(12px,calc(1.35 * var(--unit)));text-align:center;pointer-events:none;
+ font:400 max(40px,calc(4.6 * var(--unit)))/1.2 var(--font-display);letter-spacing:.01em
+}
+.leaderboard-panel,#leaderboard-choices{
+ background:var(--panel);color:#fff;border:1px solid var(--rim);
+ border-radius:var(--radius-box);box-shadow:var(--panel-shadow)
+}
+.leaderboard-panel{min-height:0;padding:var(--pad)}
+.leaderboard-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:max(12px,calc(1.3 * var(--unit)))}
+.leaderboard-tabs button{
+ display:grid;place-content:center;min-width:0;min-height:max(52px,calc(5.25 * var(--unit)));
+ font:700 clamp(18px,calc(1.72 * var(--unit)),22px)/1.2 var(--font-ui);letter-spacing:-.012em;
+ padding:.46em .2em
+}
+.leaderboard-track{position:relative;min-width:0}
+#leaderboard-track-name{display:flex;width:100%;height:100%;align-items:center;justify-content:center;gap:.38em}
+#leaderboard-track-name span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#leaderboard-track-name svg{flex:none;width:.7em;height:.7em;transition:transform .15s}
+#leaderboard-track-name[aria-expanded=true] svg{transform:rotate(180deg)}
+#leaderboard-choices{
+ position:absolute;top:calc(100% + 12px);left:0;right:0;z-index:2;
+ display:grid;gap:9px;padding:11px;--button-depth:3px;
+ max-height:min(38dvh,320px);overflow:auto;overscroll-behavior:contain
+}
+#leaderboard-choices[hidden]{display:none}
+#leaderboard-choices button{
+ min-height:44px;padding:10px 12px;font:700 clamp(16px,1.5vw,19px)/1.2 var(--font-ui);
+ letter-spacing:-.015em;-webkit-text-stroke:0
+}
+#leaderboard-content{margin-top:var(--pad);min-height:42px;overflow:auto;scrollbar-width:thin;scrollbar-color:#aaa #000}
+#leaderboard-content ol{list-style:none;margin:0;padding:0}
+.leaderboard-row{
+ color:var(--place-color,#fff);
+ display:grid;grid-template-columns:minmax(1.35em,auto) minmax(0,1fr) auto;align-items:center;
+ padding:.1em .32em;gap:.48em;font:400 clamp(20px,min(2.2vw,3.7dvh),26.64px)/1.2 var(--font-display)
+}
+.leaderboard-row[data-position="1"]{--place-color:#ffd04a}
+.leaderboard-row[data-position="2"]{--place-color:#bdc7d6}
+.leaderboard-row[data-position="3"]{--place-color:#df945d}
+.leaderboard-row+.leaderboard-row{margin-top:.12em}
+.leaderboard-row:last-child{padding-bottom:calc(.1em + 2px)}
+.leaderboard-driver{font:700 .65em/1.2 var(--font-ui);overflow-wrap:anywhere}
+.leaderboard-driver small{display:inline-block;vertical-align:middle;margin-left:.7em;font:700 .47em/1 var(--font-ui);padding:.32em .45em;border-radius:var(--radius-box);background:var(--place-color,#fff);color:black;letter-spacing:.04em}
+.leaderboard-score{white-space:nowrap;font-variant-numeric:tabular-nums}
+.leaderboard-empty{text-align:center;margin:0;font:600 clamp(16px,1.35vw,18px)/1.4 var(--font-ui);
+ display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;min-height:42px;padding:5px}
+.leaderboard-retry{padding:7px 12px}
+@media(max-width:590px){
+ .leaderboard-dialog{--pad:clamp(12px,3.4vw,18px)}
+ .leaderboard-tabs{gap:clamp(8px,2vw,16px)}
+ .leaderboard-tabs button{font-size:clamp(14px,3.6vw,20px);min-height:clamp(48px,10vw,64px)}
+ .leaderboard-row{font-size:clamp(18px,min(5.7vw,3.7dvh),26px);gap:.36em;padding-inline:.1em}
+ .leaderboard-driver{font-size:.7em}
+ #leaderboard-title{font-size:clamp(36px,8.2vw,54px)}
+}
+@media(max-height:520px){
+ .leaderboard-dialog{--pad:12px;max-height:calc(100dvh - 28px)}
+ #leaderboard-title{font-size:36px;margin-bottom:9px}
+ .leaderboard-tabs button{min-height:42px;font-size:min(3.6vw,18px)}
+ #leaderboard-content{max-height:calc(100dvh - 207px);min-height:40px}
+}
+.leaderboard-drive{align-self:center;margin:var(--pad) 0 0;padding:11px 22px;font:700 16px var(--font-ui)}

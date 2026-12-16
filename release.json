@@ -1,6 +1,6 @@
 {
-  "revision": "ea81cf77b9f80bc8",
-  "generatedAt": "2026-12-16T10:45:38.710Z",
+  "revision": "954482020377616b",
+  "generatedAt": "2026-12-16T11:28:25.810Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -213,19 +213,9 @@
       "sha256": "366e85240354b98a008a3741e437a95b2a4b48c2b133130cdcce41603662e074"
     },
     {
-      "path": "assets/menu-models/bioums-ii.bin",
-      "bytes": 332661,
-      "sha256": "6b2fdb218f0602ac41096b2870ad5b6f0179244d8eae755bd83aebcc193a6443"
-    },
-    {
       "path": "assets/menu-models/car.bin",
       "bytes": 716347,
       "sha256": "d6d925e59e0a702a84d2b883eb2aad10f30f60979e04e87abfaadbca00a566ba"
-    },
-    {
-      "path": "assets/menu-models/community-track-244.bin",
-      "bytes": 100694,
-      "sha256": "48ec1e1be46b44c7fe2bf37b0aaa5a6a9b1ca0c298e2455fcc28a3a93bead8ac"
     },
     {
       "path": "assets/menu-models/jumper-airlines-drive.bin",
@@ -236,11 +226,6 @@
       "path": "assets/menu-models/jumper-airlines.bin",
       "bytes": 220334,
       "sha256": "d3a782f9de1ce1c37cf95d572403d1d45a5c579496314f7d95f80ed2c1251a59"
-    },
-    {
-      "path": "assets/menu-models/kackifyed-winter-5.bin",
-      "bytes": 41082,
-      "sha256": "915c32d98ef5779ab6078ae2ba275d5a44fb609a9acfc7072a9e2aabdbee8f2b"
     },
     {
       "path": "assets/scenery/CREDITS.md",
@@ -444,8 +429,8 @@
     },
     {
       "path": "src/drive-preload.js",
-      "bytes": 1194,
-      "sha256": "5348d35001c6be7c8e977550f9cb5ca8f44d683d70850cce4115dd9f9e653e26"
+      "bytes": 1155,
+      "sha256": "d6291c144f4d0feb8e16f496684557ddfcd91fa16b3dd290dbf3796f036f2b36"
     },
     {
       "path": "src/drive-presentation.js",
@@ -569,8 +554,8 @@
     },
     {
       "path": "src/leaderboard.js",
-      "bytes": 6933,
-      "sha256": "eefdd93cb27f72fc2e70de0c52f176322b084ef633afc421bc213106d50d41df"
+      "bytes": 7182,
+      "sha256": "733c772064d34320512b4c00334a34366972f4e0e8010b2b264fee920d6c567e"
     },
     {
       "path": "src/map-boot.js",
@@ -589,13 +574,13 @@
     },
     {
       "path": "src/menu-model.js",
-      "bytes": 1835,
-      "sha256": "197dc0ec1d335da5fae7d2f7f34956f9f0ec85afc945e03255bf791a4a6874b6"
+      "bytes": 2198,
+      "sha256": "71febb189b49f10ec162c3c54ac04a036a3ab175708310f86e551f48bd716859"
     },
     {
       "path": "src/menu-view.js",
-      "bytes": 3468,
-      "sha256": "6512bdbe2035c32d314871c28116efb51d0d68568e17bf51d9e32a5b904dc3b9"
+      "bytes": 3420,
+      "sha256": "be9bc08b718ea522e406ee9b508b7cb49ecbcd572def8886c63c76830f6865ef"
     },
     {
       "path": "src/play-boot.js",
@@ -609,13 +594,13 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 23880,
-      "sha256": "3a7f3a108663f30d4d2be27db15543ab6444bc613e5b40009b7b21ccb16f76bf"
+      "bytes": 23441,
+      "sha256": "376b0f08fe37720a9407bde7134ea158d442bc796d99d32e040e13f81229c6b2"
     },
     {
       "path": "src/ranked-tracks.js",
-      "bytes": 699,
-      "sha256": "f5abe609290e5094a7d4a7333691cd82d050a5e698ff8346d46d82c21de62c68"
+      "bytes": 478,
+      "sha256": "570331fed9529494a2dabf405c6d287b7d2390b230685b7a980faaf1ef4907a1"
     },
     {
       "path": "src/start-cliff-layout.js",
@@ -653,34 +638,9 @@
       "sha256": "d0476beda674837be1b9182d9bd69a530d8dfeade3821161531c076f5c67a952"
     },
     {
-      "path": "tracks/bioums-ii.json",
-      "bytes": 71606,
-      "sha256": "7166d15bab4502edc34b977888bee2c7e79ec776d548e79079120093c5c8a311"
-    },
-    {
-      "path": "tracks/community-track-244.json",
-      "bytes": 265507,
-      "sha256": "55da03dd7f2daba7d8198339cdf2396f1d043efe8cfa2970799fe965bfc55de6"
-    },
-    {
       "path": "tracks/jumper-airlines.json",
       "bytes": 97796,
       "sha256": "e6fd297b37ec601393472ed3d75f76863ee15ec94aed367185f93a2879587942"
-    },
-    {
-      "path": "tracks/kackifyed-winter-5.json",
-      "bytes": 403928,
-      "sha256": "5ff4e5a459d24917a40ebe9533f9b5a615a5fbb2322217942d2a2749c42ae308"
-    },
-    {
-      "path": "tracks/layout-manifest.json",
-      "bytes": 475,
-      "sha256": "ea37a9b8ef5a00cf57f13bc9579cb177eee9293365ab8ad57eb4386eba6fae14"
-    },
-    {
-      "path": "tracks/parts-catalog.json",
-      "bytes": 7900,
-      "sha256": "4490e04d91bb1ca4437de6f1ba1d11d01e74762690f5fdf4b172c03bfcb1f951"
     },
     {
       "path": "vendor/three/BufferGeometryUtils.js",
@@ -727,7 +687,7 @@
     {
       "path": "about.html",
       "bytes": 3228,
-      "sha256": "f21da8ea35739f4b817b45822dc73e96011492f2072e0dcea9e8287ba01b68db"
+      "sha256": "deb150098fa02dbc733710dbeb9660d48a1ee30e25d25666c06b10343c391295"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -735,5 +695,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 69936053
+  "totalBytes": 68712065
 }
