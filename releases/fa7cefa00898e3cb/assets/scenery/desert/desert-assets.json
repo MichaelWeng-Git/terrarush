@@ -1,0 +1,217 @@
+{
+ "rocks": {
+  "slab": {
+   "size": [
+    0.1442,
+    0.0707,
+    0.0886
+   ],
+   "triangles": 640,
+   "source": "stone_01"
+  },
+  "block": {
+   "size": [
+    2.3931,
+    1.4506,
+    3.0824
+   ],
+   "triangles": 640,
+   "source": "namaqualand_boulder_03"
+  },
+  "crag": {
+   "size": [
+    2.5147,
+    1.8818,
+    2.4882
+   ],
+   "triangles": 640,
+   "source": "namaqualand_boulder_04"
+  },
+  "pile": {
+   "size": [
+    2.5189,
+    0.8353,
+    1.2113
+   ],
+   "triangles": 899,
+   "source": "namaqualand_boulder_02"
+  },
+  "ledge": {
+   "size": [
+    8.2711,
+    4.8949,
+    4.3942
+   ],
+   "triangles": 900,
+   "source": "namaqualand_cliff_01"
+  },
+  "outcrop": {
+   "size": [
+    20.1743,
+    7.1951,
+    6.5885
+   ],
+   "triangles": 2600,
+   "source": "namaqualand_cliff_02"
+  },
+  "slab_s": {
+   "size": [
+    0.1398,
+    0.0709,
+    0.0867
+   ],
+   "triangles": 200,
+   "source": "stone_01"
+  },
+  "block_s": {
+   "size": [
+    2.4028,
+    1.4525,
+    3.0941
+   ],
+   "triangles": 220,
+   "source": "namaqualand_boulder_03"
+  },
+  "crag_s": {
+   "size": [
+    2.5106,
+    1.8615,
+    2.4561
+   ],
+   "triangles": 220,
+   "source": "namaqualand_boulder_04"
+  },
+  "pile_s": {
+   "size": [
+    2.5119,
+    0.819,
+    1.2241
+   ],
+   "triangles": 300,
+   "source": "namaqualand_boulder_02"
+  },
+  "ledge_s": {
+   "size": [
+    8.2675,
+    4.8115,
+    4.3784
+   ],
+   "triangles": 300,
+   "source": "namaqualand_cliff_01"
+  },
+  "stone_a": {
+   "size": [
+    0.1327,
+    0.0655,
+    0.0802
+   ],
+   "triangles": 36,
+   "source": "stone_01"
+  },
+  "stone_b": {
+   "size": [
+    2.4458,
+    1.8953,
+    2.4136
+   ],
+   "triangles": 36,
+   "source": "namaqualand_boulder_04"
+  },
+  "stone_c": {
+   "size": [
+    2.3525,
+    1.3982,
+    2.9082
+   ],
+   "triangles": 36,
+   "source": "namaqualand_boulder_03"
+  },
+  "branch": {
+   "size": [
+    0.242,
+    0.4276,
+    0.214
+   ],
+   "triangles": 260,
+   "source": "dead_quiver_branch_01"
+  }
+ },
+ "plants": {
+  "lucida_a": {
+   "height": 2.3389,
+   "width": 1.9657,
+   "frame": 2.5728,
+   "topFrame": 2.1622,
+   "row": 0,
+   "triangles": 3593,
+   "source": "searsia_lucida"
+  },
+  "lucida_c": {
+   "height": 1.6798,
+   "width": 1.5089,
+   "frame": 1.8478,
+   "topFrame": 1.6598,
+   "row": 1,
+   "triangles": 2996,
+   "source": "searsia_lucida"
+  },
+  "lucida_e": {
+   "height": 1.025,
+   "width": 1.0339,
+   "frame": 1.1373,
+   "topFrame": 1.1373,
+   "row": 2,
+   "triangles": 1992,
+   "source": "searsia_lucida"
+  },
+  "burchellii_m": {
+   "height": 2.5874,
+   "width": 3.5754,
+   "frame": 3.9329,
+   "topFrame": 3.9329,
+   "row": 3,
+   "triangles": 10035,
+   "source": "searsia_burchellii"
+  },
+  "burchellii_s": {
+   "height": 1.9357,
+   "width": 2.2731,
+   "frame": 2.5004,
+   "topFrame": 2.5004,
+   "row": 4,
+   "triangles": 2597,
+   "source": "searsia_burchellii"
+  },
+  "rooibos_a": {
+   "height": 0.5395,
+   "width": 0.8434,
+   "frame": 0.9278,
+   "topFrame": 0.9278,
+   "row": 5,
+   "triangles": 1599,
+   "source": "wild_rooibos_bush"
+  },
+  "rooibos_c": {
+   "height": 0.4484,
+   "width": 0.4721,
+   "frame": 0.5193,
+   "topFrame": 0.5193,
+   "row": 6,
+   "triangles": 898,
+   "source": "wild_rooibos_bush"
+  },
+  "quiver": {
+   "height": 1.4689,
+   "width": 0.8808,
+   "frame": 1.6157,
+   "topFrame": 0.9689,
+   "row": 7,
+   "triangles": 3600,
+   "source": "quiver_tree_02"
+  }
+ },
+ "atlas": {
+  "rows": 8,
+  "columns": 3
+ }
+}
