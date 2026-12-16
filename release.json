@@ -1,6 +1,6 @@
 {
-  "revision": "df7d5d7826e485a4",
-  "generatedAt": "2026-12-16T12:09:09.405Z",
+  "revision": "a528e711d5d5b3c0",
+  "generatedAt": "2026-12-16T12:16:38.726Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -304,8 +304,8 @@
     },
     {
       "path": "src/accounts.js",
-      "bytes": 9624,
-      "sha256": "a3973975c84b879493e3614b4883bcabb73621c6b4b662ce8a2e0872bb2d0893"
+      "bytes": 9653,
+      "sha256": "4be3b777a7addc905abf0f7cfa0a0c54bb1332c55e5a21f998cf89d9d7d5d114"
     },
     {
       "path": "src/canyon-geology.js",
@@ -554,8 +554,8 @@
     },
     {
       "path": "src/leaderboard.js",
-      "bytes": 6692,
-      "sha256": "8463ceaf4381fb9bddc7f362472726248052dd1dc35f33104a1833f5b51179c6"
+      "bytes": 7701,
+      "sha256": "89a6cdb85d5beae094c2cb486070e23fec246cdffba99b4576ee108dc1254e0a"
     },
     {
       "path": "src/map-boot.js",
@@ -687,7 +687,7 @@
     {
       "path": "about.html",
       "bytes": 3325,
-      "sha256": "91a36fd465ada86f18aea10552df250880e92a0b06a5a6ac71fcd2ec44725d4e"
+      "sha256": "4ed7e28c73fae6f52ef2f5d481d75f7ba3bb106b67eb5d85eae1b0b1b4bea3b7"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -695,5 +695,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 68715581
+  "totalBytes": 68716619
 }
