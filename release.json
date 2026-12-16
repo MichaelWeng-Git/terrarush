@@ -1,6 +1,6 @@
 {
-  "revision": "a528e711d5d5b3c0",
-  "generatedAt": "2026-12-16T12:16:38.726Z",
+  "revision": "363f7a5a91cab466",
+  "generatedAt": "2026-12-16T12:27:40.769Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -554,8 +554,8 @@
     },
     {
       "path": "src/leaderboard.js",
-      "bytes": 7701,
-      "sha256": "89a6cdb85d5beae094c2cb486070e23fec246cdffba99b4576ee108dc1254e0a"
+      "bytes": 9154,
+      "sha256": "ba7cbf300e13b0a1d7c13561afe256073e0ab1d4e9c60149c7b0f1c936ca90fe"
     },
     {
       "path": "src/map-boot.js",
@@ -687,7 +687,7 @@
     {
       "path": "about.html",
       "bytes": 3325,
-      "sha256": "4ed7e28c73fae6f52ef2f5d481d75f7ba3bb106b67eb5d85eae1b0b1b4bea3b7"
+      "sha256": "a68ffaf2180cd3fe01988e1c4084743383a84e7cbb3c6cec11cfffcf54814584"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -695,5 +695,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 68716619
+  "totalBytes": 68718072
 }
