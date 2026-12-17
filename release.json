@@ -1,6 +1,6 @@
 {
-  "revision": "5d1e953f1cf5c477",
-  "generatedAt": "2026-12-17T03:02:11.292Z",
+  "revision": "1caf8a5e15f38800",
+  "generatedAt": "2026-12-17T03:15:39.655Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -360,7 +360,7 @@
     {
       "path": "src/drive-barriers.js",
       "bytes": 6247,
-      "sha256": "2fcc14c318bba6f18128c7affc673e2fd3d644824711ca2691a3c63284c8a4bf"
+      "sha256": "d9e39eeaee5c7895c38632018eae815f0b0690c8bc587b230a565e9862a58749"
     },
     {
       "path": "src/drive-bridge.js",
@@ -405,7 +405,7 @@
     {
       "path": "src/drive-environment.js",
       "bytes": 6414,
-      "sha256": "18a0265677e8d9121cc38571d6e6d7b5b95e41515932afd8365798cd50d28c4e"
+      "sha256": "aa845c9e25075bfe2c905823848fff648e1441cc77ad0ede3144a1d2c984e0d2"
     },
     {
       "path": "src/drive-finish.js",
@@ -475,7 +475,7 @@
     {
       "path": "src/drive-surface.js",
       "bytes": 8046,
-      "sha256": "26baf04fb78da206d44f6b09796b8b0b17e62bbbecf303494967c2f718ef2704"
+      "sha256": "d887ba1a104388468bc66695cb0be3aacbf5d6fdd5d76b77a051b3b8b74a3b7d"
     },
     {
       "path": "src/drive-terrain.js",
@@ -625,7 +625,7 @@
     {
       "path": "src/terrain-surface.js",
       "bytes": 21278,
-      "sha256": "a45d36d50741f280c7f064d44d76a3d3ad6ccf405839f9c25d794861dbfc76b9"
+      "sha256": "fbe0488e312d433557849e952f34db39427728ced124dba336eaebf0cb83702d"
     },
     {
       "path": "src/track-card-input.js",
@@ -697,7 +697,7 @@
     {
       "path": "about.html",
       "bytes": 3325,
-      "sha256": "f89242a3504a2c36934235582af14b11717d349e6142e367207a1894d2bac77f"
+      "sha256": "b825e71d8567a0bc957677cdbedcd216a09689acc843fdcdfe2bce2c96e62017"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
