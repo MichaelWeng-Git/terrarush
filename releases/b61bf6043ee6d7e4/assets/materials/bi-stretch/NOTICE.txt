@@ -1,0 +1,7 @@
+bi_stretch
+Source: https://polyhaven.com/a/bi_stretch
+Authors: colormass (photography), Rico Cilliers (processing)
+License: CC0 https://polyhaven.com/license
+Downloaded 2026-12-03. Original 2K JPG maps, verified against official API MD5.
+See manifest.json for exact file URLs and checksums.
+No external requests are needed while playing.
