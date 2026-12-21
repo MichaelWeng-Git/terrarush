@@ -1,6 +1,6 @@
 {
-  "revision": "40cc6b905c7a5b1f",
-  "generatedAt": "2026-12-21T09:27:01.382Z",
+  "revision": "a557e6a67fc86b53",
+  "generatedAt": "2026-12-21T17:06:04.923Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -309,13 +309,13 @@
     },
     {
       "path": "src/accounts.css",
-      "bytes": 4604,
-      "sha256": "eeef5105b6b7686ec637d260c42fd963c8238766f80c3574ad391409baf2350d"
+      "bytes": 4628,
+      "sha256": "0d29a1de4c1a4509e1dcd8ecbc518c041cc2e992b6f5db4fa0ad64b2b9063a42"
     },
     {
       "path": "src/accounts.js",
-      "bytes": 9653,
-      "sha256": "4be3b777a7addc905abf0f7cfa0a0c54bb1332c55e5a21f998cf89d9d7d5d114"
+      "bytes": 9977,
+      "sha256": "ed0a9d90519877e8b78e6013be8f5b7a48d2a0d28b378007d4a65573a0e93e57"
     },
     {
       "path": "src/canyon-geology.js",
@@ -548,6 +548,26 @@
       "sha256": "ec335e3a51f849e89c100097ee0b1577047300cfd93a905d4fa62eb7d73924be"
     },
     {
+      "path": "src/garage-kit.js",
+      "bytes": 5006,
+      "sha256": "10f894af8a9b66b46c2e47f28c37b2cf690f4164a1d0720473bc1c56aac0576a"
+    },
+    {
+      "path": "src/garage-view.js",
+      "bytes": 5454,
+      "sha256": "75571329cff91730412d1cd222f0970f9115498c139f25a2b0f63df281a470b7"
+    },
+    {
+      "path": "src/garage.css",
+      "bytes": 8550,
+      "sha256": "05fc8435139b64655d541fcc3b59bf7a555d59b6d2069017807a5f313a700480"
+    },
+    {
+      "path": "src/garage.js",
+      "bytes": 8993,
+      "sha256": "f0780dabd9929eedef3be9acea9435cef6207b78d0ac288fbe6f86062b645145"
+    },
+    {
       "path": "src/hex-track-card.js",
       "bytes": 3406,
       "sha256": "25e230f45c5e9c4077259eea922c52eb633ebe57cc39af53d66388b7767ad790"
@@ -579,8 +599,8 @@
     },
     {
       "path": "src/leaderboard.js",
-      "bytes": 9154,
-      "sha256": "ba7cbf300e13b0a1d7c13561afe256073e0ab1d4e9c60149c7b0f1c936ca90fe"
+      "bytes": 8969,
+      "sha256": "42916e2eb13c0560fff137d0ee7548e426e87e57a8ca3fa1663155d283d46e7d"
     },
     {
       "path": "src/map-boot.js",
@@ -619,8 +639,8 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 24932,
-      "sha256": "7cf3ba732f97daf2610ad5456559db56ea5514b99c92b103f24fdfbe17ef12c1"
+      "bytes": 24958,
+      "sha256": "ad8a4d6c3183420d47234c2468401a4cd7ff0a104f3a5b9928d9e420c3470d49"
     },
     {
       "path": "src/ranked-tracks.js",
@@ -712,7 +732,7 @@
     {
       "path": "about.html",
       "bytes": 3325,
-      "sha256": "4c875e70eda56bc5ec98d3600d8492443b4f0a32e5f1cb0217431142274be4bc"
+      "sha256": "534b44bcd9b3c711083d96d7f44bc74dc590051ec0ca07a78bc26bed69982600"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -720,5 +740,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 72993321
+  "totalBytes": 73021513
 }
