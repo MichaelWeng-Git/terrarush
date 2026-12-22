@@ -1,6 +1,6 @@
 {
-  "revision": "ac3f5669e2b562b8",
-  "generatedAt": "2026-12-22T09:33:28.393955Z",
+  "revision": "331d08c3e8d1657f",
+  "generatedAt": "2026-12-22T14:03:32.266787Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -329,8 +329,8 @@
     },
     {
       "path": "src/car-visual.js",
-      "bytes": 7427,
-      "sha256": "f9f1a3f5c13f22409e8712552e496b2e0342537a2797c028d6ecd52490d5898c"
+      "bytes": 7835,
+      "sha256": "85193aee6319881ed47db8bdbbdd486e21672f76177e6d4fc7c26b1ebe9ce460"
     },
     {
       "path": "src/corners.css",
@@ -574,8 +574,8 @@
     },
     {
       "path": "src/garage-kit.js",
-      "bytes": 5006,
-      "sha256": "10f894af8a9b66b46c2e47f28c37b2cf690f4164a1d0720473bc1c56aac0576a"
+      "bytes": 7636,
+      "sha256": "61c35a01a394e3d7f95fd996bcc48a6ba53d7bfef53b1d3de4994542e42256a5"
     },
     {
       "path": "src/garage-view.js",
@@ -584,13 +584,13 @@
     },
     {
       "path": "src/garage.css",
-      "bytes": 8550,
-      "sha256": "05fc8435139b64655d541fcc3b59bf7a555d59b6d2069017807a5f313a700480"
+      "bytes": 9517,
+      "sha256": "f7ef2fd986de7e25024ac199d8c5bcaad5593f7e99df0bec8f6ffafa084112be"
     },
     {
       "path": "src/garage.js",
-      "bytes": 8993,
-      "sha256": "f0780dabd9929eedef3be9acea9435cef6207b78d0ac288fbe6f86062b645145"
+      "bytes": 9159,
+      "sha256": "570637e2f896270d90bef0960d307d25763c25a6e970922d42f4a36046bac643"
     },
     {
       "path": "src/hex-track-card.js",
@@ -757,7 +757,7 @@
     {
       "path": "about.html",
       "bytes": 3366,
-      "sha256": "45d6aaedb7f5fe99089d348c183faca096dcf5355085592a73aa7c657d14d34c"
+      "sha256": "4de52237e6a5e81db5f763a521a5edfb792aaa4624887bb053b8dfdc7dc776d1"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -765,5 +765,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 73056294
+  "totalBytes": 73060465
 }
