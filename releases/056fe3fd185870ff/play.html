@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="color-scheme" content="dark"><style>html{background:#080808;color-scheme:dark}</style><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0c0c0e"><title>TerraRush</title>
+<link rel="preload" as="style" href="./src/ui-theme.css">
+<link rel="stylesheet" href="./src/play.css"><link rel="stylesheet" href="./src/accounts.css">
+<script>document.fonts?.load('40px Anton','TERRARUSH').catch(()=>{});</script><link rel="preconnect" href="https://zmstqvjuinidxdaevjrb.supabase.co" crossorigin>
+<link rel="modulepreload" href="./src/play-boot.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/play-init.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-UIRNADSI.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-YHJQEBM3.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-BPALOQRU.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-RFZWW5DG.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-YGMNTGGV.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-2RHBQG3Q.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/play.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-NBXUN25J.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-2JOILBP5.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-FAZNEY5K.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-D42UNWRX.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-TKHTEH6R.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-GJHK4SAM.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-FIOK3VN6.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-VCVF7YWV.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-W4WYU6FJ.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-VZT6UY4S.js" fetchpriority="auto">
+<link rel="modulepreload" href="./src/shared-HZHUKRFI.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-YM3GNMFM.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-GZPXOH4K.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-COFPNRUU.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-BLQKK3KT.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-E637Z2JC.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-IXH4KP7H.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-ZF4W3T7G.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-QWDBY5EP.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-4ZIW74AR.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-2N5JBCZU.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/shared-DPJCS3CO.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/drive-barriers-worker.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/drive-sky-worker.js" fetchpriority="low">
+<link rel="modulepreload" href="./src/desert-relief-worker.js" fetchpriority="low">
+</head>
+<body data-phase="menu">
+<svg class="icon-definitions" aria-hidden="true"><defs>
+<clipPath id="track-hex" clipPathUnits="objectBoundingBox"><path/></clipPath>
+<symbol id="flag-icon" viewBox="0 0 24 24"><path d="M5 21 8 3m0 1c5-4 7 4 14 0l-2 10c-6 4-9-4-14 0" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+<symbol id="finish-icon" viewBox="0 0 24 24"><path d="M5 21V3h15v12H5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 3h5v4H5zm10 0h5v4h-5zM10 7h5v4h-5zm-5 4h5v4H5zm10 0h5v4h-5z" fill="currentColor"/></symbol>
+</defs></svg>
+<header class="topbar">
+ <a class="brand" href="./play.html">TERRARUSH</a>
+ <div class="top-actions"></div>
+</header>
+<main id="menu" class="menu">
+ <section aria-label="Tracks">
+ <div id="tracks" class="tracks" aria-label="Track selection">
+  <article class="track-card" aria-labelledby="track-title">
+   <h2 class="sr-only" id="track-title">Jumper Airlines</h2>
+   <div class="track-card-shape" aria-hidden="true"></div>
+   <div id="track-preview" class="track-card-preview">
+    <canvas id="game" tabindex="0" aria-label="3D track preview"></canvas>
+   </div>
+   <button id="start" class="track-card-record" aria-label="Drive Jumper Airlines" aria-busy="true"><strong id="best-menu-time" class="sr-only">Loading…</strong></button>
+   <svg class="track-card-labels" aria-hidden="true">
+    <g><text data-hex-label="title"></text></g>
+    <g><text data-hex-label="record"></text></g>
+   </svg>
+  </article>
+ </div>
+ <div class="menu-links"><a id="source" target="_blank" rel="noopener" hidden>Credits</a><span class="game-version" aria-label="Version 1.0.1">1.0.1</span></div>
+ </section>
+</main>
+<section id="hud" class="hud" hidden aria-label="Race telemetry">
+ <div class="race-summary">
+ <button id="race-pause" class="race-top" aria-label="Pause race"><span class="time-box record"><span class="caption">RECORD</span><strong id="best">—</strong></span><span class="time-box current"><span class="caption">TIME</span><strong id="time">00:00.000</strong></span><span class="time-box difference"><span class="caption">SPLIT</span><strong id="difference">—</strong></span></button>
+ <nav id="finish-actions" class="finish-actions" aria-label="Race result actions" hidden><button id="finish-home" type="button">Back to Home</button><button id="finish-again" type="button">Race Again</button></nav>
+ </div>
+ <div class="checkpoint-badge" aria-label="Checkpoint progress"><svg aria-hidden="true"><use href="#flag-icon"/></svg><strong id="checkpoint">0 / 0</strong></div>
+ <div class="speed" aria-label="Speed in kilometres per hour"><div id="speed-ticks" class="speed-ticks" aria-hidden="true"></div><div class="speed-reading"><strong id="speed">0</strong><span>KM/H</span></div></div>
+ <div id="ready-hint" class="hint-panel" hidden><kbd>W</kbd> / <kbd>↑</kbd><strong>Start</strong></div>
+ <div id="reset-hint" class="reset-hint" hidden><div><button id="reset"><kbd>R</kbd> Respawn</button></div><div><button id="restart"><kbd>T</kbd> Restart</button></div></div>
+</section>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<div id="dialog" class="dialog" hidden role="dialog" aria-modal="true" aria-labelledby="dialog-title"><section>
+ <h2 id="dialog-title">Paused</h2><p id="result-time" class="result-time" hidden></p><p id="dialog-body"></p>
+ <button id="resume" class="primary">Resume</button><button id="dialog-restart">Race again</button><button id="dialog-menu">Back to home</button>
+</section></div>
+<div id="error" class="error" role="alert" hidden></div>
+<div id="launch-help" class="dialog" hidden role="alertdialog" aria-modal="true" aria-labelledby="launch-title"><section>
+ <h2 id="launch-title">Open TerraRush on localhost</h2>
+ <p id="launch-description">This game needs the local server. It cannot run from a file preview.</p>
+ <a id="launch-link" class="primary" href="http://localhost:8765/play.html">Open game</a>
+ <p id="launch-instructions">Server not running? Double-click <strong>Start TerraRush.command</strong> in the project folder.</p>
+</section></div>
+<noscript><div class="error" role="alert">Enable JavaScript to play TerraRush.</div></noscript>
+<script type="module" src="./src/play-boot.js"></script>
+</body></html>
