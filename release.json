@@ -1,6 +1,6 @@
 {
-  "revision": "331d08c3e8d1657f",
-  "generatedAt": "2026-12-22T14:03:32.266787Z",
+  "revision": "206737ba55b289cf",
+  "generatedAt": "2026-12-23T00:13:35.398Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -294,8 +294,8 @@
     },
     {
       "path": "play.html",
-      "bytes": 4816,
-      "sha256": "18a8d1231b7a8e0566af7c3e454614f0b221d2b9c2a7e3271c8a1760eb5c2807"
+      "bytes": 4746,
+      "sha256": "97816c836ea880f1e3810b26864a4afd8c0a88ef078c8cae031965bb2500ba19"
     },
     {
       "path": "src/account-avatar.js",
@@ -574,8 +574,8 @@
     },
     {
       "path": "src/garage-kit.js",
-      "bytes": 7636,
-      "sha256": "61c35a01a394e3d7f95fd996bcc48a6ba53d7bfef53b1d3de4994542e42256a5"
+      "bytes": 5878,
+      "sha256": "4e43da9ddcb04cfa5dcdc0a7147e206b678aafb46bdd66fb807fc413287c9075"
     },
     {
       "path": "src/garage-view.js",
@@ -584,18 +584,18 @@
     },
     {
       "path": "src/garage.css",
-      "bytes": 9517,
-      "sha256": "f7ef2fd986de7e25024ac199d8c5bcaad5593f7e99df0bec8f6ffafa084112be"
+      "bytes": 9472,
+      "sha256": "07805b5cee0f902c745a009b037ef6fd05c2d6c128ba70289d82b0108f8eed05"
     },
     {
       "path": "src/garage.js",
-      "bytes": 9159,
-      "sha256": "570637e2f896270d90bef0960d307d25763c25a6e970922d42f4a36046bac643"
+      "bytes": 8898,
+      "sha256": "f5934e628ca0bf7eb849a739bf91014d433c3ac2bf4c00e990ef451d20895d34"
     },
     {
       "path": "src/hex-track-card.js",
-      "bytes": 3406,
-      "sha256": "25e230f45c5e9c4077259eea922c52eb633ebe57cc39af53d66388b7767ad790"
+      "bytes": 4048,
+      "sha256": "d30dbacc30fd26750ab5b088c8d4524bb3565281bd14b57f3fd8b75fccee5353"
     },
     {
       "path": "src/layout-format.js",
@@ -649,8 +649,13 @@
     },
     {
       "path": "src/menu-view.js",
-      "bytes": 3438,
-      "sha256": "17c9eb6d76234169a894fdf1887d78dbf4f78077a5cded3e039e3ea05cfac190"
+      "bytes": 3317,
+      "sha256": "e8020984c167f07f73e0d974838c4f7b77b2fd136367e5bd62e5fc523307c7cf"
+    },
+    {
+      "path": "src/paint-swatches.js",
+      "bytes": 2118,
+      "sha256": "e8b702dc56b6254901d5e2ac4b038845a96800122359dd8b0aa241d500974c05"
     },
     {
       "path": "src/play-boot.js",
@@ -659,8 +664,8 @@
     },
     {
       "path": "src/play.css",
-      "bytes": 11427,
-      "sha256": "9ac7dcdc24f450f620ee044bddd727511524753504abff5bfa471e84015402ba"
+      "bytes": 12202,
+      "sha256": "655e7a24eb13b9723953fdf0600320fdc75208f295fbb127e46e273c4efb6a58"
     },
     {
       "path": "src/play.js",
@@ -699,8 +704,8 @@
     },
     {
       "path": "src/ui-theme.css",
-      "bytes": 632,
-      "sha256": "7d2e4795a36ce8f4816ed141aa9b7cbb280ee9a911e53b77c12786a3b5cbc0c8"
+      "bytes": 718,
+      "sha256": "95ed778fdcb2c8679451cbd7d4031c0b7cb8a5f101807505335c6a54e2e1b3bb"
     },
     {
       "path": "src/woodland-habitat.js",
@@ -757,7 +762,7 @@
     {
       "path": "about.html",
       "bytes": 3366,
-      "sha256": "4de52237e6a5e81db5f763a521a5edfb792aaa4624887bb053b8dfdc7dc776d1"
+      "sha256": "3bc92a28734589a8c7ea5d6de86fedab3da15ae0027fdbe6076563c028cfcc38"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -765,5 +770,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 73060465
+  "totalBytes": 73061831
 }
