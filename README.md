@@ -1,6 +1,6 @@
 # TerraRush — 网站发布包
 
-当前版本：206737ba55b289cf
+当前版本：e39109305cb7c4ca
 
 这是可直接发布的游戏前端，包含实际游戏、3D 地图和运行所需资源。选图和地图入口都需要登录。此包不包含编辑工程、历史备份、数据库管理凭据或开发截图。
 
@@ -18,7 +18,7 @@ Vercel 已连接 MichaelWeng-Git/terrarush 的 main 分支，后续推送发布�
 
 ## 后续更新
 
-本地继续编辑 TerraRush 后，重新运行 tools/package-github-pages.mjs，上传新生成发布包的内容。所有运行文件位于带内容版本号的 releases/206737ba55b289cf/ 内，避免新旧资源混用。更新根目录入口时保留完整 releases 文件夹。
+本地继续编辑 TerraRush 后，重新运行 tools/package-github-pages.mjs，上传新生成发布包的内容。所有运行文件位于带内容版本号的 releases/e39109305cb7c4ca/ 内，避免新旧资源混用。更新根目录入口时保留完整 releases 文件夹。
 
 新玩家首次登录时使用 Google 显示名。已注册的玩家沿用已有名字。浏览器保留本地最佳成绩和已装备的外观。Distance 排行榜与 Garage 共用每位玩家的历史累计里程。
 
