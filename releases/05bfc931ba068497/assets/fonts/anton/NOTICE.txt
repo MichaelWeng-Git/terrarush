@@ -1,0 +1,4 @@
+Anton — Vernon Adams. Licensed under the SIL Open Font License 1.1.
+Source: https://github.com/google/fonts/tree/main/ofl/anton
+Font and OFL downloaded from the official Google Fonts repository on 2026-12-04.
+See OFL.txt for full license.
