@@ -1,6 +1,6 @@
 {
-  "revision": "e39109305cb7c4ca",
-  "generatedAt": "2026-12-23T05:58:35.782Z",
+  "revision": "ceece79aba58eace",
+  "generatedAt": "2026-12-23T13:05:03.345Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -364,13 +364,13 @@
     },
     {
       "path": "src/desert-relief.js",
-      "bytes": 20654,
-      "sha256": "7cbce75436c75e4e739ac77d34474a469e01766f61034297e40b0d831d5a3885"
+      "bytes": 21527,
+      "sha256": "08c9c555d704e639275eb45c10c96c1fd3e4072e4709bf141967971582a6e44a"
     },
     {
       "path": "src/desert-surface.js",
-      "bytes": 9955,
-      "sha256": "6c7bb15592563b0a6e03e1c0fb4a856b265b6b9a18377cab9cb3b34b3dd4e2b7"
+      "bytes": 10396,
+      "sha256": "0f6fc6756c9ea8c921e889a99876619cd2676f2c27b203814563d2481562fb04"
     },
     {
       "path": "src/drive-audio.js",
@@ -409,13 +409,13 @@
     },
     {
       "path": "src/drive-canyon.js",
-      "bytes": 19841,
-      "sha256": "3a8dbb7bc9425f6e6dac703b1bbd18fd602415f9492ad0be09091bc509fc04db"
+      "bytes": 20262,
+      "sha256": "b728fd2702b89c0a273d697a089c71e4b32a7fa73216cdc2cfe814f4d8ac48c4"
     },
     {
       "path": "src/drive-car.js",
-      "bytes": 21838,
-      "sha256": "f2c9a7ea9416585447d0c1fd54d692b20ef2732696c0bc764088d838314e5f48"
+      "bytes": 22595,
+      "sha256": "63a95f737f10609aeb6564ad43887ed5c419f293fcd960d9a2d5e7b63f42f18c"
     },
     {
       "path": "src/drive-collision-index.js",
@@ -429,13 +429,13 @@
     },
     {
       "path": "src/drive-effects.js",
-      "bytes": 6616,
-      "sha256": "c01cc872ffaaa1dec14805dd0894a72a980cfb391b6785ade6e74e936d4ec63d"
+      "bytes": 8085,
+      "sha256": "411f1fd1d09aa4073d1a1a54e0a38cd7fb42490a0e0139041dc674ac6f40fb65"
     },
     {
       "path": "src/drive-environment.js",
-      "bytes": 6455,
-      "sha256": "34a6971fbeeea324b77db0dd0d333f7cda5eb5a20c25860948d149e1d95e6bd7"
+      "bytes": 8023,
+      "sha256": "1aef25be62aa8dcf57da82bb3d52bbe10bad18397659084e69bd0d33b855306f"
     },
     {
       "path": "src/drive-finish.js",
@@ -449,8 +449,8 @@
     },
     {
       "path": "src/drive-instances.js",
-      "bytes": 4460,
-      "sha256": "a9a744d6e2f2e7e4fb57f0bc7b31632f0890a7a43da63a6ac8a4ff06a971e9f9"
+      "bytes": 6957,
+      "sha256": "72b23c09106910ff0b3d7eef95dfe2d5f46bdb290d1c265333574e11a7b4ed46"
     },
     {
       "path": "src/drive-markers.js",
@@ -464,8 +464,8 @@
     },
     {
       "path": "src/drive-motion.js",
-      "bytes": 7055,
-      "sha256": "7a3efc0b026a0c9b702c76d6bc31f439a5b7216946301044027bc3ce810a362d"
+      "bytes": 7082,
+      "sha256": "e445feee823654f7a76abad433daf43ecb5bc1d4d96f38856b7f6a608f2945d8"
     },
     {
       "path": "src/drive-preload.js",
@@ -489,8 +489,8 @@
     },
     {
       "path": "src/drive-scenery.js",
-      "bytes": 26917,
-      "sha256": "7217d3afe65449f3e3a1e86ebcde47c381769ab8c6515e70d77b131e61d4339a"
+      "bytes": 28829,
+      "sha256": "aaf37d91753cf35d6a97c3f1478bccdc27e5bf787657f1bd5f43a932eac84adc"
     },
     {
       "path": "src/drive-sky-worker.js",
@@ -504,8 +504,8 @@
     },
     {
       "path": "src/drive-start.js",
-      "bytes": 5338,
-      "sha256": "0ee4ac52c26b5d480870964acac7dcf6563095a0dcca545ca688f73e2d65f745"
+      "bytes": 10501,
+      "sha256": "6542e02f3cc4a3a65836b2f4103bc7b5408cdd6b42c8a100442de3b5fbd26ba9"
     },
     {
       "path": "src/drive-surface.js",
@@ -529,8 +529,8 @@
     },
     {
       "path": "src/drive-world.js",
-      "bytes": 8202,
-      "sha256": "ad0b7e217c6cb820a38defdfe2cc7ead99191c5198bcf2b3d4710c36c2d547be"
+      "bytes": 8686,
+      "sha256": "7a667b52dcb041442bdfa39c7931117badb20895d46ec32328174417dedbe321"
     },
     {
       "path": "src/driver-records.js",
@@ -669,8 +669,8 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 24869,
-      "sha256": "382721d0b4bc91e376aa648eaa81e980a1c0360764c2800a24e2afcb83e0da31"
+      "bytes": 25320,
+      "sha256": "666f9d5faa9b9e5d976415414849bf2d46241b88d8275fc267f1e83697eb0164"
     },
     {
       "path": "src/ranked-tracks.js",
@@ -689,8 +689,8 @@
     },
     {
       "path": "src/terrain-surface.js",
-      "bytes": 20211,
-      "sha256": "e6b6c293c1b8b1a9234c5234ad5b16dd130c4c9cf6da1ba1301e7f377834e457"
+      "bytes": 15638,
+      "sha256": "217ec0d988d2e71193a432f1c689895d3cbf8c3fe8cd32e64d6038010d33d0e5"
     },
     {
       "path": "src/track-card-input.js",
@@ -762,7 +762,7 @@
     {
       "path": "about.html",
       "bytes": 3366,
-      "sha256": "771242948a8197922130a960bffeae9701775a1d76a295ae4fe4dfbde635cdf9"
+      "sha256": "c7e68b3b7f886640ecde29c304c8b463b5ab023b81719a458f5d9435ec119a4a"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -770,5 +770,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 73061831
+  "totalBytes": 73073321
 }

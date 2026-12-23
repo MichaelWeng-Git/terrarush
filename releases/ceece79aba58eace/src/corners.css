@@ -1,0 +1,39 @@
+/* One radius for all rectangular surfaces: the original Sign In card.
+   Tiny controls are naturally limited by half their shorter edge. */
+:root{
+ --radius-box:22px;
+ --radius-panel:var(--radius-box);
+ --radius-control:var(--radius-box);
+ --panel-shadow:8px 8px 0 #000;
+ --button-depth:5px;
+ --button-face:#25252b;
+ --button-hover:#34343c;
+ --button-ink:#fff;
+}
+/* One raised surface for all buttons. The track card's hit area is invisible
+   and its shadow belongs to the hexagon itself. */
+:is(.primary,.google-button,.account-save,
+    button[aria-pressed=true],button[aria-current=true],button.on,button.active,button.sel){
+ --button-face:#fff;--button-hover:#fff;--button-ink:#000;
+}
+:root :is(button:not(.track-card-record),a.primary,a.play,nav a){
+ border:0;border-radius:var(--radius-box);
+ color:var(--button-ink);background:var(--button-face);
+ box-shadow:var(--button-depth) var(--button-depth) 0 #000;
+ transition:background-color .12s,color .12s,box-shadow .09s,translate .09s
+}
+:root :is(button:not(.track-card-record):enabled,a.primary,a.play,nav a):hover{
+ background:var(--button-hover)
+}
+:root :is(button:not(.track-card-record):enabled,a.primary,a.play,nav a):active{
+ translate:calc(var(--button-depth) - 1px) calc(var(--button-depth) - 1px);
+ box-shadow:1px 1px 0 #000
+}
+:root :is(button:not(.track-card-record),a.primary,a.play,nav a):focus-visible{
+ outline:2px solid #9999a6;outline-offset:4px
+}
+:root button:disabled{--button-depth:2px;--button-face:#25252b;--button-ink:#9999a6}
+@media(prefers-reduced-motion:reduce){
+ :root :is(button:not(.track-card-record):enabled,a.primary,a.play,nav a):active{translate:none}
+ :root :is(button:not(.track-card-record),a.primary,a.play,nav a){transition:none}
+}

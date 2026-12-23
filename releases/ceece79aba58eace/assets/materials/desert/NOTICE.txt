@@ -1,0 +1,10 @@
+Red desert ground — Poly Haven, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Downloaded 2026-12-15. Official 1K JPEG diffuse, OpenGL normal and ARM (AO/roughness/metal) maps, unmodified.
+
+red_sand                  Red Sand                  Rohit Seervi   3 m    https://polyhaven.com/a/red_sand
+red_laterite_soil_stones  Red Laterite Soil Stones  Amal Kumar     2 m    https://polyhaven.com/a/red_laterite_soil_stones
+sandy_gravel_02           Sandy Gravel 02           Dario Barresi  2.5 m  https://polyhaven.com/a/sandy_gravel_02
+sandstone_cracks          Sandstone Cracks          Rob Tuytel     2 m    https://polyhaven.com/a/sandstone_cracks
+
+src/terrain-surface.js packs them into two four-layer array textures at load;
+src/desert-surface.js blends them with a world-space coverage field. Shading only.

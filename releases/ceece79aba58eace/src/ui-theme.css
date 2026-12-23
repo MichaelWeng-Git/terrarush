@@ -1,0 +1,6 @@
+@font-face{font-family:Anton;src:url('../assets/fonts/anton/Anton-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+:root{--font-ui:Arial,Helvetica,sans-serif;--font-display:Anton,'Arial Narrow',Arial,sans-serif;--paper:#0c0c0e;--panel:#17171b;--ink:#fff;--muted:#bcbcc5;--rim:#3e3e46;--accent:#c6613d;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--radius-control:12px;--radius-panel:24px;color-scheme:dark}
+body{font-family:var(--font-ui);font-style:normal;font-weight:400}
+button,input,select,output,kbd{font-family:var(--font-ui);font-style:inherit}
+
+:root{--paint-sheen:linear-gradient(155deg,#ffffff50 0%,transparent 54%,#0002 100%)}
