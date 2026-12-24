@@ -1,6 +1,6 @@
 {
-  "revision": "3b3810cdb976c170",
-  "generatedAt": "2026-12-24T14:14:20.856Z",
+  "revision": "8a3f89a1588568c0",
+  "generatedAt": "2026-12-24T15:33:51.058Z",
   "files": [
     {
       "path": "assets/barriers/weathered-concrete/NOTICE.txt",
@@ -229,13 +229,13 @@
     },
     {
       "path": "assets/menu-models/jumper-airlines-drive.bin",
-      "bytes": 1132106,
-      "sha256": "ec2b1a6efca1ef2a6a85268340929f5d0b9bf1329fb885fc738240135e59ff66"
+      "bytes": 970160,
+      "sha256": "808269a177b4ec68c125aaa46c7f786914a62d4ea50b702d252906f1d8baa1c7"
     },
     {
       "path": "assets/menu-models/jumper-airlines.bin",
-      "bytes": 231251,
-      "sha256": "7fe82da276cfc9ee544d092523513166e89733a93b2b9cb4dd4149dc0eae2361"
+      "bytes": 211465,
+      "sha256": "9f1b51b00210382ed06af64dd69f33c4be8d9e305a716c8c0c440c6899f5a453"
     },
     {
       "path": "assets/menu-models/twist-and-turns-smooth-drive.bin",
@@ -315,17 +315,17 @@
     {
       "path": "index.html",
       "bytes": 3548,
-      "sha256": "56850e7a84ed207907ac7ef207ec140083317be35329c9f1b6810b2f237be875"
+      "sha256": "98eff1fdbff2f22c4269575f40f0d429b76d97add6e69326fdf2c44c3ba418bc"
     },
     {
       "path": "map.html",
       "bytes": 2089,
-      "sha256": "4e309283b442cea989ca53df2546e52a5225d4b0823b74d6168150c74d86423f"
+      "sha256": "7e6386b4fd5c9e30b55695b3637b7d6394a19f94e667af273069a7d151f58198"
     },
     {
       "path": "play.html",
       "bytes": 7786,
-      "sha256": "68a0429524fefc4f2161acb6e924c7755a67e6ba5a6702515f72606b2b1c6cd3"
+      "sha256": "ee155db282960241cb8dd5b71226d753138b6ae6d7deef083ef43500d072cc55"
     },
     {
       "path": "src/accounts.css",
@@ -360,7 +360,7 @@
     {
       "path": "src/entry.js",
       "bytes": 12547,
-      "sha256": "76e43d035b4b595cde88698a59d1ca2742d3eb57dc10fe9b953cbdf3a09a4963"
+      "sha256": "a0e059937b7ad54129ff3a9d59a2d5dc56f814d4e06a64ba2b1c1cfcf6c89161"
     },
     {
       "path": "src/garage.css",
@@ -380,7 +380,7 @@
     {
       "path": "src/map-boot.js",
       "bytes": 111,
-      "sha256": "77ba3ada17671a499bddc6d35cf5e68c2185b2cca157bf8851af0b7ed13e095a"
+      "sha256": "50ceed5589c99dd74a5e8c85452865f0ad0aab909362570dca632c9708e505cb"
     },
     {
       "path": "src/play-boot.js",
@@ -390,7 +390,7 @@
     {
       "path": "src/play-init.js",
       "bytes": 4195,
-      "sha256": "a0cd7933415b5a6bd3ccd26aabb49760b433bb4f1d2afea4207d778c9ca95314"
+      "sha256": "1e3160cdc89a5e523e7647ba158690f252a7ab7a89db517f4f0f964c1a5a41b2"
     },
     {
       "path": "src/play.css",
@@ -399,8 +399,8 @@
     },
     {
       "path": "src/play.js",
-      "bytes": 151198,
-      "sha256": "4cde42c3f40bdc90eb52be44cfe1869b8f52d9a3e97886044411a4d935b24605"
+      "bytes": 151871,
+      "sha256": "de5a23834daf638e8211cbdc43c14ebf3fe3d449a1d68a1d2d8bb5d6fa915abd"
     },
     {
       "path": "src/shared-2JOILBP5.js",
@@ -416,6 +416,11 @@
       "path": "src/shared-64FGXPNL.js",
       "bytes": 155,
       "sha256": "081dbf3b76d62c46adff88b9fd4d19b9e6638111619c240140aafbfb6c6f337b"
+    },
+    {
+      "path": "src/shared-6DSXIBY4.js",
+      "bytes": 1558,
+      "sha256": "7eee99a8ff3addac9f9fb24a8bdb74daec9d5c8cfc8e79ad37746db99656b93a"
     },
     {
       "path": "src/shared-BLQKK3KT.js",
@@ -463,19 +468,14 @@
       "sha256": "c47db3a817cd1cf0e6067a5db1ec2a250763e1af80ebbcad1139c516836b9137"
     },
     {
-      "path": "src/shared-ID3GEKAF.js",
-      "bytes": 81835,
-      "sha256": "efcafdb36c33942832d8f74b1eb0b338b39a1a75d62ea2ff226a4836073c0943"
+      "path": "src/shared-K5GVGP54.js",
+      "bytes": 28639,
+      "sha256": "36e223479342875cff5739e880a46519360f43a262d0bef44ebfec45d166191b"
     },
     {
       "path": "src/shared-NBXUN25J.js",
       "bytes": 4826,
       "sha256": "af770ba413af1df6d0f550c06125753c647deae67f5850a52385333992010af5"
-    },
-    {
-      "path": "src/shared-NI2RLDSN.js",
-      "bytes": 20652,
-      "sha256": "e00a5b2c1e672b4ad57ed18017a861e74f5ef2a53f0a131f54227481ca19ec97"
     },
     {
       "path": "src/shared-OSKRRGZN.js",
@@ -503,9 +503,9 @@
       "sha256": "a2ad6c2dd6eef778207b383d51439ab598e1aac9515bb1b134d0598b31b2cd54"
     },
     {
-      "path": "src/shared-SIOMRRYO.js",
-      "bytes": 1558,
-      "sha256": "1a6bc7e3497efb306199ecab6e2263b410cd3b0dc7405fee06e97c132257024b"
+      "path": "src/shared-SNXSDMIX.js",
+      "bytes": 19182,
+      "sha256": "d3005077d1ca473bc5c3f922ce5b588ae000fe1a6dbc3d62dfb1826789fafe12"
     },
     {
       "path": "src/shared-TACHRUDQ.js",
@@ -538,9 +538,9 @@
       "sha256": "92723d663486fad836ebb4aa8a709688030003a64018c4595e7b4709c3aeaf50"
     },
     {
-      "path": "src/shared-X2NPG53J.js",
-      "bytes": 28639,
-      "sha256": "b13de4a20019e93eb36389e6bb077c260be309c5ac9d8e230a1fe047a648f978"
+      "path": "src/shared-XEDAP7JH.js",
+      "bytes": 81104,
+      "sha256": "d66956ae15ac0ad92bad37d4a606cd39cac11562372d1148879c387316832c21"
     },
     {
       "path": "src/shared-YHJQEBM3.js",
@@ -559,8 +559,8 @@
     },
     {
       "path": "tracks/jumper-airlines.json",
-      "bytes": 98174,
-      "sha256": "aa6384aeb81f0e8d96b02d2b032ab1385592d177a43ce78b433e621f7c69a3c8"
+      "bytes": 97796,
+      "sha256": "e6fd297b37ec601393472ed3d75f76863ee15ec94aed367185f93a2879587942"
     },
     {
       "path": "tracks/twist-and-turns-smooth.json",
@@ -587,7 +587,7 @@
     {
       "path": "about.html",
       "bytes": 3366,
-      "sha256": "fb0305ab3d6efd5955ac2d5a8df5ed9c1d941ecd8eb2269b4744f50cf9d55697"
+      "sha256": "10aef1c391fe41469fdbd346a5b306a27cba589c42ef4d394ec290c461556f6b"
     },
     {
       "path": "assets/menu-films/jumper-airlines.jpg",
@@ -595,5 +595,5 @@
       "sha256": "dd3465e2f5c4307d3c388c2a7537581a95de6f92922dd75b9a7a77c3b5a5daee"
     }
   ],
-  "totalBytes": 74995400
+  "totalBytes": 74811762
 }
