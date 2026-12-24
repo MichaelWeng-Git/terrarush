@@ -1,0 +1,6397 @@
+{
+  "format": "terrarush-procedural-layout-v1",
+  "name": "Jumper Airlines",
+  "env": "summer",
+  "cellSize": 5,
+  "levelHeight": 5,
+  "sunDirection": 28,
+  "source": {
+    "url": "https://polytrackcodes.com/tracks/jumper-airlines",
+    "metadata": {
+      "name": "Jumper Airlines",
+      "author": "STARvoid",
+      "lastModified": "2026-09-09T01:11:07+00:00"
+    }
+  },
+  "blocks": [
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": -20,
+      "y": 28,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 3,
+      "x": -12,
+      "y": 26,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 0,
+      "widths": [
+        10,
+        20
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": -4,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "roundEnds": "end",
+      "widths": [
+        18,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 0,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        18,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 4,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        18,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 8,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        10,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 12,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 16,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 20,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 24,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 28,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 0,
+      "widths": [
+        22,
+        10
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 0,
+      "widths": [
+        22,
+        22
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -44,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -40,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 1,
+      "partId": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        18,
+        10
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -20,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        18,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -16,
+      "axis": 0,
+      "color": 1,
+      "partId": 0,
+      "widths": [
+        10,
+        18
+      ]
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 0
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 38,
+      "y": 29,
+      "z": 20,
+      "axis": 0,
+      "color": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 44,
+      "y": 29,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 0,
+      "widths": [
+        20,
+        20
+      ]
+    },
+    {
+      "t": "tr:TurnSharp",
+      "r": 1,
+      "x": -28,
+      "y": 26,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 1,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:SlopeUp",
+      "r": 0,
+      "x": -28,
+      "y": 26,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 2,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:SlopeUp",
+      "r": 3,
+      "x": -16,
+      "y": 28,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 2,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:Start",
+      "r": 0,
+      "x": 0,
+      "y": 25,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 5,
+      "startOrder": 0
+    },
+    {
+      "t": "tr:Finish",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 6
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 23,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 24,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 25,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 25,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 25,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -28,
+      "y": 26,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 26,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 27,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 27,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -28,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 20,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 21,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 21,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 21,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 22,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 22,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 22,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 22,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 23,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 23,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 23,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 23,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 23,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 25,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 25,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 25,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 25,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 26,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 26,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 26,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 26,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 27,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 27,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 27,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -24,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -24,
+      "y": 30,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 22,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 23,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 23,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 23,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 24,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 24,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 25,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 25,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 25,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 25,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 25,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 26,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 26,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 26,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 26,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 27,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 27,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 27,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -20,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -20,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -16,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -16,
+      "y": 25,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -16,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -16,
+      "y": 26,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -16,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -16,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 3,
+      "x": -16,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -12,
+      "y": 25,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -12,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -4,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -4,
+      "y": 24,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": -4,
+      "y": 25,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 23,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 24,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 0,
+      "y": 24,
+      "z": 4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 21,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 22,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 23,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 23,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 23,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 24,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 24,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 25,
+      "z": 0,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 28,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 4,
+      "y": 30,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 19,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 20,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 20,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 21,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 21,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 21,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 22,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 22,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 22,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 23,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 23,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 23,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 24,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 24,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 25,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 26,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 26,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 27,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 27,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 28,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 30,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 8,
+      "y": 31,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 21,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 22,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 22,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 23,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 23,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 23,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 23,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 23,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 24,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 25,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 25,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 25,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 26,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 26,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 27,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 27,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 29,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 30,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 31,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 31,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 12,
+      "y": 32,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 22,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 23,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 24,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 24,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 24,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 25,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 26,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 30,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 31,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 31,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 16,
+      "y": 32,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 27,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 28,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 29,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 30,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 30,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 20,
+      "y": 31,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": -76,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -76,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 30,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 31,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 31,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 31,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 24,
+      "y": 31,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 25,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 25,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 26,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 26,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 26,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 26,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 30,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 30,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 31,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 28,
+      "y": 31,
+      "z": -32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 22,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 22,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 23,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 23,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 23,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 24,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 24,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 24,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 24,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 24,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 25,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 26,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 27,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -52,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -44,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 28,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": -52,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 30,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 32,
+      "y": 30,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 21,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 22,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 22,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 23,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 23,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 24,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 24,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 24,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 25,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 25,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 25,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 25,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 25,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 26,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 27,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -52,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -48,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -44,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 8,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 36,
+      "y": 28,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 23,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 24,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 24,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 25,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 25,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 25,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 26,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 26,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 26,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 26,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 26,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 27,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -48,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -44,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": -96,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": -44,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 29,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 30,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 40,
+      "y": 30,
+      "z": -44,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 26,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 26,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 27,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -92,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 28,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 29,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 30,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 30,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 30,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 30,
+      "z": -36,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 30,
+      "z": 40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 31,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 31,
+      "z": -40,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 44,
+      "y": 32,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 26,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 27,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 27,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 27,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -88,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -76,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 28,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": -84,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": -80,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": -76,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": 24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 29,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 30,
+      "z": -76,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 30,
+      "z": 28,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 48,
+      "y": 30,
+      "z": 32,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 23,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 24,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 25,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 25,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 26,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 26,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 26,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 26,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 27,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 27,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 27,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 27,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 28,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 30,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 52,
+      "y": 31,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 25,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 26,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 26,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 27,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 27,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 27,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 28,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 29,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 56,
+      "y": 30,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 60,
+      "y": 27,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 60,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 60,
+      "y": 28,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 60,
+      "y": 29,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:Block",
+      "r": 0,
+      "x": 60,
+      "y": 29,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 29
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 0,
+      "x": -28,
+      "y": 28,
+      "z": -24,
+      "axis": 0,
+      "color": 0,
+      "partId": 36,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 1,
+      "x": 32,
+      "y": 29,
+      "z": 36,
+      "axis": 0,
+      "color": 1,
+      "partId": 36,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 3,
+      "x": 32,
+      "y": 30,
+      "z": -28,
+      "axis": 0,
+      "color": 0,
+      "partId": 36,
+      "roundEnds": "end",
+      "bankRise": 2
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 2,
+      "x": 44,
+      "y": 29,
+      "z": 32,
+      "axis": 0,
+      "color": 1,
+      "partId": 36,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 3,
+      "x": 52,
+      "y": 29,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 36,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:TurnShort",
+      "r": 2,
+      "x": 56,
+      "y": 29,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 36,
+      "bankRise": 2
+    },
+    {
+      "t": "tr:SlopeUpLong",
+      "r": 3,
+      "x": 20,
+      "y": 25,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 38,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:SlopeUpLong",
+      "r": 1,
+      "x": 32,
+      "y": 29,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 38,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:SlopeUpLong",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -48,
+      "axis": 0,
+      "color": 1,
+      "partId": 38,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:TurnSLeft",
+      "r": 1,
+      "x": -16,
+      "y": 26,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 41
+    },
+    {
+      "t": "tr:TurnSRight",
+      "r": 1,
+      "x": 48,
+      "y": 29,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 42
+    },
+    {
+      "t": "tr:Straight",
+      "r": 1,
+      "x": 36,
+      "y": 29,
+      "z": 36,
+      "axis": 0,
+      "color": 1
+    },
+    {
+      "t": "tr:IntersectionCross",
+      "r": 1,
+      "x": 36,
+      "y": 29,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "partId": 44
+    },
+    {
+      "t": "tr:PillarBranch2",
+      "r": 1,
+      "x": 33,
+      "y": 29,
+      "z": -15,
+      "axis": 0,
+      "color": 0,
+      "partId": 46
+    },
+    {
+      "t": "tr:PillarBranch2",
+      "r": 2,
+      "x": 33,
+      "y": 29,
+      "z": -9,
+      "axis": 0,
+      "color": 0,
+      "partId": 46
+    },
+    {
+      "t": "tr:PillarBranch2",
+      "r": 0,
+      "x": 39,
+      "y": 29,
+      "z": -15,
+      "axis": 0,
+      "color": 0,
+      "partId": 46
+    },
+    {
+      "t": "tr:PillarBranch2",
+      "r": 3,
+      "x": 39,
+      "y": 29,
+      "z": -9,
+      "axis": 0,
+      "color": 0,
+      "partId": 46
+    },
+    {
+      "t": "tr:Checkpoint",
+      "r": 2,
+      "x": -28,
+      "y": 28,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 52,
+      "checkpointOrder": 1,
+      "roundEnds": "end"
+    },
+    {
+      "t": "tr:Checkpoint",
+      "r": 2,
+      "x": 28,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 1,
+      "partId": 52,
+      "checkpointOrder": 2
+    },
+    {
+      "t": "tr:HalfBlock",
+      "r": 2,
+      "x": 36,
+      "y": 29,
+      "z": 34,
+      "axis": 0,
+      "color": 0
+    },
+    {
+      "t": "tr:Checkpoint",
+      "r": 2,
+      "x": 44,
+      "y": 29,
+      "z": 28,
+      "axis": 0,
+      "color": 1,
+      "partId": 52,
+      "checkpointOrder": 2
+    },
+    {
+      "t": "tr:Checkpoint",
+      "r": 1,
+      "x": 48,
+      "y": 29,
+      "z": -20,
+      "axis": 0,
+      "color": 0,
+      "partId": 52,
+      "checkpointOrder": 0,
+      "widths": [
+        10,
+        20
+      ]
+    },
+    {
+      "t": "tr:HalfBlock",
+      "r": 1,
+      "x": 32,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 53
+    },
+    {
+      "t": "tr:HalfBlock",
+      "r": 2,
+      "x": 32,
+      "y": 28,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 53
+    },
+    {
+      "t": "tr:HalfBlock",
+      "r": 0,
+      "x": 40,
+      "y": 28,
+      "z": -16,
+      "axis": 0,
+      "color": 0,
+      "partId": 53
+    },
+    {
+      "t": "tr:HalfBlock",
+      "r": 3,
+      "x": 40,
+      "y": 28,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 53
+    },
+    {
+      "t": "tr:SignArrowDown",
+      "r": 1,
+      "x": -24,
+      "y": 27,
+      "z": -8,
+      "axis": 0,
+      "color": 0,
+      "partId": 62
+    },
+    {
+      "t": "tr:TurnLong3",
+      "r": 0,
+      "x": 0,
+      "y": 25,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 83,
+      "bankRise": 1.71429
+    },
+    {
+      "t": "tr:IntersectionYLong",
+      "r": 2,
+      "x": 36,
+      "y": 29,
+      "z": -4,
+      "axis": 0,
+      "color": 0,
+      "partId": 100,
+      "smooth": true
+    },
+    {
+      "t": "tr:IntersectionYLongLeft",
+      "r": 2,
+      "x": 40,
+      "y": 29,
+      "z": 12,
+      "axis": 0,
+      "color": 1,
+      "smooth": true
+    },
+    {
+      "t": "tr:TurnSLongRight",
+      "r": 2,
+      "x": 32,
+      "y": 29,
+      "z": 12,
+      "axis": 0,
+      "color": 1,
+      "partId": 165,
+      "smooth": true
+    },
+    {
+      "t": "tr:StraightShort",
+      "r": 3,
+      "x": -9,
+      "y": 26,
+      "z": -12,
+      "axis": 0,
+      "color": 0,
+      "widths": [
+        20,
+        20
+      ]
+    },
+    {
+      "t": "tr:StraightShort",
+      "r": 1,
+      "x": 41,
+      "y": 29,
+      "z": -20,
+      "widths": [
+        20,
+        20
+      ],
+      "roundEnds": "end",
+      "axis": 0,
+      "color": 0
+    },
+    {
+      "t": "tr:StraightShort",
+      "r": 3,
+      "x": -7,
+      "y": 26,
+      "z": -12,
+      "widths": [
+        20,
+        20
+      ],
+      "roundEnds": "end",
+      "axis": 0,
+      "color": 0
+    },
+    {
+      "t": "tr:Straight",
+      "r": 0,
+      "x": 36,
+      "y": 29,
+      "z": -80,
+      "widths": [
+        22,
+        22
+      ],
+      "roundEnds": "start",
+      "axis": 0,
+      "color": 0
+    }
+  ],
+  "rendering": {
+    "generator": "TerraRush procedural geometry v1",
+    "layout": "Local playtest revision: lower landing extended by only 10 m after first yellow checkpoint; finish island moved 160 m toward final ramp. Other original anchors preserved.",
+    "geometry": "Independent approximate replacements; not original meshes; driving not validated"
+  },
+  "localEdits": [
+    {
+      "date": "2026-11-30",
+      "reason": "User correction at 20:12: extend original lower landing by only two car lengths (10 m), not an 80 m straight",
+      "dropJump": {
+        "launchEdge": [
+          130,
+          155,
+          -60
+        ],
+        "landingEdgeBefore": [
+          -50,
+          130,
+          -60
+        ],
+        "landingEdgeAfter": [
+          -40,
+          130,
+          -60
+        ],
+        "gapBeforeMetres": 180,
+        "gapAfterMetres": 170,
+        "addedBlockIndices": [
+          605
+        ]
+      },
+      "finishJump": {
+        "launchEdge": [
+          180,
+          155,
+          -270
+        ],
+        "landingEdgeBefore": [
+          180,
+          145,
+          -570
+        ],
+        "landingEdgeAfter": [
+          180,
+          145,
+          -410
+        ],
+        "gapBeforeMetres": 300,
+        "gapAfterMetres": 140,
+        "movedBlockIndices": [
+          11,
+          12,
+          28,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          272,
+          273,
+          274,
+          278,
+          279,
+          284,
+          285,
+          288,
+          289,
+          290,
+          291,
+          294,
+          295,
+          296,
+          297,
+          298,
+          305,
+          306,
+          307,
+          308,
+          312,
+          314,
+          316,
+          318,
+          321,
+          322,
+          326,
+          327,
+          328,
+          333,
+          334,
+          335,
+          341,
+          342,
+          343,
+          344,
+          345,
+          351,
+          352,
+          353,
+          354,
+          355,
+          369,
+          375,
+          383,
+          386,
+          391,
+          392,
+          393,
+          394,
+          399,
+          400,
+          401,
+          402,
+          409,
+          410,
+          411,
+          412,
+          433,
+          436,
+          437,
+          441,
+          442,
+          448,
+          449,
+          450,
+          451,
+          465,
+          466,
+          472,
+          476,
+          477,
+          482,
+          483,
+          484,
+          485,
+          497,
+          498,
+          503,
+          504,
+          508,
+          510,
+          515,
+          516,
+          517,
+          518,
+          524,
+          525,
+          526,
+          531,
+          596,
+          597,
+          598,
+          599
+        ],
+        "translationGrid": [
+          0,
+          0,
+          32
+        ]
+      },
+      "originalSha256": "c405f6228b01eeb3ee226c7b1b1ac0f9dbcef1c18dfc3c5df4757209b148df82"
+    },
+    {
+      "date": "2026-11-30",
+      "reason": "User selected the middle yellow-flag branch for removal; close both former connections with blocks while keeping left and right routes.",
+      "replacedOriginalIndices": [
+        22,
+        581,
+        589,
+        603
+      ],
+      "removedCheckpoint": {
+        "position": [
+          180,
+          145,
+          140
+        ],
+        "order": 2
+      },
+      "barriersWorld": [
+        [
+          190,
+          145,
+          100
+        ],
+        [
+          180,
+          145,
+          170
+        ]
+      ],
+      "backupFile": "handoff/original-layouts/jumper-airlines-before-middle-closure.json"
+    },
+    {
+      "date": "2026-12-01",
+      "description": "Smooth the fork-to-bend and yellow-gate approaches: continuous road edges and guardrails at both ends; preserve anchors, height, checkpoints and branch closure.",
+      "indices": [
+        602,
+        603,
+        604
+      ],
+      "backup": "handoff/original-layouts/jumper-airlines-before-smooth-curves.json"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Round the exposed corners of the three main jump takeoff/landing ends inward by 2 m, keeping centreline positions, ramp heights and jump gaps. Remove the two yellow arrow boards to the right of the finish (former indices 596/597); finish gate and checkpoint triggers remain.",
+      "backup": "handoff/original-layouts/jumper-airlines-before-rounded-ends.json"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Remove the two remaining finish-area arrow boards at grid (28,29,-92) and (32,29,-92); one was mostly buried by terrain with only a yellow corner visible. Preserve roads, gates, terrain, physics and UI. Hillside ramp redesign remains concept-only.",
+      "backup": "handoff/original-layouts/jumper-airlines-before-finish-sign-cleanup.json",
+      "removedBlocks": [
+        {
+          "t": "tr:SignArrowRight",
+          "r": 0,
+          "x": 28,
+          "y": 29,
+          "z": -92,
+          "axis": 0,
+          "color": 0,
+          "partId": 59
+        },
+        {
+          "t": "tr:SignArrowRight",
+          "r": 0,
+          "x": 32,
+          "y": 29,
+          "z": -92,
+          "axis": 0,
+          "color": 0,
+          "partId": 59
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Bank the eight quarter turns inward with the Twist and Turns profile. Keep the jump platforms, approach widths, ramp heights and gate positions."
+    }
+  ]
+}
