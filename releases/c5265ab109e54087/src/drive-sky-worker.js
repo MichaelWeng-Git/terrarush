@@ -1,0 +1,1 @@
+import{decodeSky}from"./shared-K43TOFOK.js";import"./shared-2JOILBP5.js";import"./shared-LLDOJUVC.js";import"./shared-CVPNQTBW.js";import"./shared-2RHBQG3Q.js";self.onmessage=({data:{bytes,profile}})=>{const sky=decodeSky(bytes,profile);self.postMessage(sky,[sky.data.buffer,sky.lighting.buffer])};

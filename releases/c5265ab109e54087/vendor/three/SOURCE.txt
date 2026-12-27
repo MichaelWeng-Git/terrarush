@@ -1,0 +1,6 @@
+Three.js r160 (MIT), from the existing pinned Three.js library bundle. No PolyTrack model assets are included here.
+https://github.com/mrdoob/three.js/tree/r160
+
+RGBELoader.js: official r160 examples/jsm/loaders/RGBELoader.js (MIT).
+https://github.com/mrdoob/three.js/blob/r160/examples/jsm/loaders/RGBELoader.js
+Only change: import 'three' rewritten to './three.module.js' for local use.

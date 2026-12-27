@@ -1,0 +1,12 @@
+TerraRush • Twist and Turns
+
+Glass Office Building
+https://mint.gg/free-3d-models/glass-office-building
+
+Modern Office Skyscraper
+https://mint.gg/free-3d-models/modern-office-skyscraper
+
+Both models are from Mint under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+The game uses simplified meshes, texture atlases and distance variants.
+Street tree credits are in ../CREDITS.md.

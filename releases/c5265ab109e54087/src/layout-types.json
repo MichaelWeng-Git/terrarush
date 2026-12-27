@@ -1,0 +1,1453 @@
+{
+  "Start": {
+    "sourceId": 5,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "Checkpoint": {
+    "sourceId": 52,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "CheckpointWide": {
+    "sourceId": 65,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneCheckpoint": {
+    "sourceId": 75,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneCheckpointWide": {
+    "sourceId": 77,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "Finish": {
+    "sourceId": 6,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneFinish": {
+    "sourceId": 76,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneFinishWide": {
+    "sourceId": 78,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "Straight": {
+    "sourceId": 0,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "StraightPillarShort": {
+    "sourceId": 120,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSharp": {
+    "sourceId": 1,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSharpPillarShort": {
+    "sourceId": 122,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "SlopeUp": {
+    "sourceId": 2,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "SlopeUpLong": {
+    "sourceId": 38,
+    "bounds": [
+      [
+        -10,
+        0,
+        -30
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "SlopeGentle": {
+    "bounds": [[-5, -0.7, -170], [5, 15.6, 10]],
+    "description": "TerraRush 180 metre rise with level entry and exit"
+  },
+  "SlopeDown": {
+    "sourceId": 3,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "SlopeDownLong": {
+    "sourceId": 39,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        30
+      ]
+    ]
+  },
+  "Slope": {
+    "sourceId": 4,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "IntersectionT": {
+    "sourceId": 43,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "IntersectionCross": {
+    "sourceId": 44,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "IntersectionYLong": {
+    "sourceId": 100,
+    "bounds": [
+      [
+        -30,
+        0,
+        -70
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "StraightTilted": {
+    "sourceId": 159,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "ToTiltedLeft": {
+    "sourceId": 166,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "ToTiltedRight": {
+    "sourceId": 167,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "TurnShort": {
+    "sourceId": 36,
+    "bounds": [
+      [
+        -10,
+        0,
+        -30
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLong": {
+    "sourceId": 37,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        50,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLong2": {
+    "sourceId": 82,
+    "bounds": [
+      [
+        -10,
+        0,
+        -70
+      ],
+      [
+        70,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLong3": {
+    "sourceId": 83,
+    "bounds": [
+      [
+        -10,
+        0,
+        -90
+      ],
+      [
+        90,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSLeft": {
+    "sourceId": 41,
+    "bounds": [
+      [
+        -30,
+        0,
+        -50
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSRight": {
+    "sourceId": 42,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSLongLeft": {
+    "sourceId": 164,
+    "bounds": [
+      [
+        -30,
+        0,
+        -70
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnSLongRight": {
+    "sourceId": 165,
+    "bounds": [
+      [
+        -10,
+        0,
+        -70
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnShortLeftWide": {
+    "sourceId": 94,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        50,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnShortRightWide": {
+    "sourceId": 95,
+    "bounds": [
+      [
+        -10,
+        0,
+        -30
+      ],
+      [
+        30,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLongLeftWide": {
+    "sourceId": 96,
+    "bounds": [
+      [
+        -10,
+        0,
+        -70
+      ],
+      [
+        70,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLongRightWide": {
+    "sourceId": 97,
+    "bounds": [
+      [
+        -10,
+        0,
+        -50
+      ],
+      [
+        50,
+        5,
+        10
+      ]
+    ]
+  },
+  "TurnLongTilted": {
+    "sourceId": 161,
+    "bounds": [
+      [-10, 0, -50],
+      [50, 10, 10]
+    ]
+  },
+  "TurnLong3Tilted": {
+    "sourceId": 163,
+    "bounds": [
+      [
+        -10,
+        0,
+        -90
+      ],
+      [
+        90,
+        10,
+        10
+      ]
+    ]
+  },
+  "ToWideMiddle": {
+    "sourceId": 7,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "ToWideLeft": {
+    "sourceId": 8,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "ToWideRight": {
+    "sourceId": 9,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "StraightWide": {
+    "sourceId": 10,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "OuterCornerWide": {
+    "sourceId": 12,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "Plane": {
+    "sourceId": 25,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneSlope": {
+    "sourceId": 35,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "HalfPlaneSlopeBottomLeft": {
+    "sourceId": 170,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "HalfPlaneSlopeBottomRight": {
+    "sourceId": 171,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "HalfPlaneSlopeTopRight": {
+    "sourceId": 173,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  "PlaneSlopeToVertical": {
+    "sourceId": 143,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "PlaneWall": {
+    "sourceId": 26,
+    "bounds": [
+      [
+        -10,
+        0,
+        5
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PlaneWallInnerCorner": {
+    "sourceId": 28,
+    "bounds": [
+      [
+        5,
+        0,
+        5
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "Block": {
+    "sourceId": 29,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "HalfBlock": {
+    "sourceId": 53,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "QuarterBlock": {
+    "sourceId": 54,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        0,
+        5,
+        10
+      ]
+    ]
+  },
+  "BlockSlopedDown": {
+    "sourceId": 68,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "BlockSlopedUp": {
+    "sourceId": 71,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "BlockSlopedUpInnerCorner": {
+    "sourceId": 72,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "HalfBlockSlopeBottomLeft": {
+    "sourceId": 174,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "HalfBlockSlopeBottomRight": {
+    "sourceId": 175,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "HalfBlockSlopeTopLeft": {
+    "sourceId": 176,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeDown": {
+    "sourceId": 86,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeUp": {
+    "sourceId": 85,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeUpLong": {
+    "sourceId": 151,
+    "bounds": [
+      [
+        -10,
+        0,
+        -30
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeVerticalBottom": {
+    "sourceId": 88,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeToVertical": {
+    "sourceId": 144,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "BlockOuterCorner": {
+    "sourceId": 188,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "BlockSlopeVerticalInnerCornerBottom": {
+    "sourceId": 153,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "WallTrackTop": {
+    "sourceId": 30,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "WallTrackMiddle": {
+    "sourceId": 31,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "WallTrackBottom": {
+    "sourceId": 32,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "WallTrackSlopeToVertical": {
+    "sourceId": 142,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        20,
+        10
+      ]
+    ]
+  },
+  "WallTrackMiddleCorner": {
+    "sourceId": 50,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "WallTrackCeiling": {
+    "sourceId": 66,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  "PillarTop": {
+    "sourceId": 19,
+    "bounds": [
+      [
+        -5,
+        0,
+        -5
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarMiddle": {
+    "sourceId": 20,
+    "bounds": [
+      [
+        -5,
+        0,
+        -5
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBottom": {
+    "sourceId": 21,
+    "bounds": [
+      [
+        -5,
+        0,
+        -5
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarShort": {
+    "sourceId": 22,
+    "bounds": [
+      [
+        -5,
+        0,
+        -5
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarTopSlope": {
+    "sourceId": 168,
+    "bounds": [
+      [
+        -5,
+        0,
+        -5
+      ],
+      [
+        5,
+        10,
+        5
+      ]
+    ]
+  },
+  "PillarBranch1": {
+    "sourceId": 45,
+    "bounds": [
+      [
+        -5,
+        0,
+        -10
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch1Top": {
+    "sourceId": 101,
+    "bounds": [
+      [
+        -5,
+        0,
+        -10
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch1Middle": {
+    "sourceId": 103,
+    "bounds": [
+      [
+        -5,
+        0,
+        -10
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch1Bottom": {
+    "sourceId": 102,
+    "bounds": [
+      [
+        -5,
+        0,
+        -10
+      ],
+      [
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch2": {
+    "sourceId": 46,
+    "bounds": [
+      [
+        -5,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch3Top": {
+    "sourceId": 107,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch3Middle": {
+    "sourceId": 108,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch5": {
+    "sourceId": 113,
+    "bounds": [
+      [
+        -10,
+        0,
+        -5
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch5Top": {
+    "sourceId": 114,
+    "bounds": [
+      [
+        -10,
+        0,
+        -5
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "PillarBranch5Middle": {
+    "sourceId": 115,
+    "bounds": [
+      [
+        -10,
+        0,
+        -5
+      ],
+      [
+        10,
+        5,
+        5
+      ]
+    ]
+  },
+  "SignArrowLeft": {
+    "sourceId": 58,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "SignArrowRight": {
+    "sourceId": 59,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "SignArrowUp": {
+    "sourceId": 61,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "SignArrowDown": {
+    "sourceId": 62,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "SignWarning": {
+    "sourceId": 63,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "SignWrongWay": {
+    "sourceId": 64,
+    "bounds": [
+      [
+        -10,
+        0,
+        -10
+      ],
+      [
+        10,
+        5,
+        -5
+      ]
+    ]
+  },
+  "StraightShort": {
+    "bounds": [
+      [
+        -5,
+        -0.7,
+        -5
+      ],
+      [
+        5,
+        0.6,
+        5
+      ]
+    ],
+    "description": "TerraRush 10 metre straight landing extension"
+  },
+  "PillarTopLow": {
+    "bounds": [
+      [
+        -2.2,
+        0,
+        -2.2
+      ],
+      [
+        2.2,
+        4,
+        2.2
+      ]
+    ],
+    "description": "TerraRush low support cap for shallow bank transitions"
+  },
+  "IntersectionYLongLeft": {
+    "bounds": [
+      [
+        -30,
+        -0.7,
+        -70
+      ],
+      [
+        5,
+        0.6,
+        10
+      ]
+    ],
+    "description": "TerraRush single retained left branch of the long fork, with closed side rails"
+  },
+  "RouteArrow": {
+    "bounds": [
+      [
+        -1.4,
+        0,
+        -2
+      ],
+      [
+        1.4,
+        0.02,
+        2
+      ]
+    ],
+    "description": "Non-colliding direction paint pointing along local +Z"
+  }
+}

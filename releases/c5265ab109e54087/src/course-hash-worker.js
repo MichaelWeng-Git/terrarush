@@ -1,0 +1,1 @@
+import{matchesArt}from"./shared-CVPNQTBW.js";self.onmessage=async({data:{id,blob,expected}})=>{try{self.postMessage({id,valid:await matchesArt(blob,expected)})}catch{self.postMessage({id,valid:null})}};

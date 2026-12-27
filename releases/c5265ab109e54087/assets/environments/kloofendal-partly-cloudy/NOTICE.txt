@@ -1,0 +1,22 @@
+Kloofendal 48d Partly Cloudy (Pure Sky) — Poly Haven
+Original photography: Greg Zaal
+Sky edits: Jarod Guest
+License: CC0, https://polyhaven.com/license
+Source: https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Official asset metadata: https://api.polyhaven.com/info/kloofendal_48d_partly_cloudy_puresky
+Official file metadata: https://api.polyhaven.com/files/kloofendal_48d_partly_cloudy_puresky
+Selected by the user and downloaded 2026-12-08 from:
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr
+
+Unmodified 2048 × 1024 Radiance HDR, 5,451,493 bytes.
+MD5 (matches official file metadata): 2eba3a4d7eeb23cbfbeca364c97e7980
+SHA256: 5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198
+
+Local source for Jumper Airlines' sky background and environment lighting.
+The source file is unchanged. Any lighting adjustments, including removing
+the sun from the ambient-light copy, are applied separately at runtime.
+No remote asset requests are needed at game runtime.
+
+Calibration in manifest.json was measured with the vendored Three.js r160
+RGBELoader. The sun direction points from the scene toward the sun, with no
+sky rotation. Apply any future sky rotation to the directional light too.

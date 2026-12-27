@@ -1,0 +1,16 @@
+Clean Asphalt — Poly Haven
+Author: Dimitrios Savva
+Source: https://polyhaven.com/a/clean_asphalt
+License: CC0 1.0 Universal — https://polyhaven.com/license
+Downloaded: 2026-12-01 from official dl.polyhaven.org URLs.
+
+Original, unmodified 2048 × 2048 JPEG maps:
+  clean_asphalt_diff_2k.jpg    MD5 d3afa117daf0846a743bbf5b4eb2464d
+  clean_asphalt_nor_gl_2k.jpg  MD5 f9d4e1b14ac5b231748b600dcd59f20e
+  clean_asphalt_rough_2k.jpg   MD5 b2dfdcd35bd5462dd8b275c6adc68d74
+
+Physical tile width: 2.1 metres. Color map is sRGB; OpenGL normal and
+roughness maps are linear data. Runtime uses mipmaps, up to 8× anisotropy,
+and restrained normal strength. No displacement or collision changes.
+Enabled for Jumper Airlines in the driving page; other maps retain their
+existing surface. The layout editor still uses its flat editing materials.
